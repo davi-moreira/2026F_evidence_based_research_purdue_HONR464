@@ -1535,12 +1535,18 @@ milestones:
       proof of presentation adopted (a photo in front of the poster), graded on completion, with the live
       presentation scored at the Expo.
     schedule_note: photo in front of your poster at the Expo
+    submit_markdown: |
+      Submit one photo as **an image file (such as JPG or PNG) or a PDF**. Name it
+      `lastname_m15` with the matching file extension (for example,
+      `lastname_m15.jpg`, `lastname_m15.png`, or `lastname_m15.pdf`).
+      Submit it on Brightspace, under **Assignments** then **M15**.
+      Brightspace carries the deadline.
     additions_markdown: |
       ### Your presentation, confirmed
 
       Presenting your poster at the Purdue Fall Undergraduate Research Expo is
-      required. Submit **a photo of you in front of your poster at the Expo**, saved as
-      your PDF. Take it at the Expo, early in your session, with the poster legible
+      required. Submit **a photo of you in front of your poster at the Expo** as an
+      image file or a PDF. Take it at the Expo, early in your session, with the poster legible
       enough to identify as yours.
 
       At the Expo, be at your poster for your whole assigned session, present with the

@@ -45,7 +45,7 @@ Due: **Tuesday, November 17, 11:59 PM.**
 
 | # | File | Description |
 |---|---|---|
-| 1 | **`lastname_m15.pdf`** | **A photo of you in front of your poster at the Expo**, saved as a PDF. The poster must be legible enough to identify as yours. |
+| 1 | **`lastname_m15`** with the matching file extension (for example, `.jpg`, `.png`, or `.pdf`) | **A photo of you in front of your poster at the Expo**, submitted as an image file or a PDF. The poster must be legible enough to identify as yours. |
 
 Every student submits their own photo, including members of an approved group.
 
