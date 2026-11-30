@@ -5750,9 +5750,19 @@ changed); the browser could not upload a local file.
 - The ms13 "peer cold run" studio notebook (not linked from any live surface) is
   left as it is.
 
-**Outside the repository (Brightspace, 2026-11-30).** The M17 assignment's
-instructions and attached PDF replaced; an M18 assignment created (due Fri Dec 11,
-11:59 PM) with the generated instructions and PDF; the Week 15/16 content updated.
+**Outside the repository (Brightspace, 2026-11-30, done in Chrome).** The course
+file `milestone_17_package_and_cold_run.pdf` overwritten with the regenerated PDF
+(the M17 assignment links to it; hash verified, no duplicate); the new
+`milestone_18_peer_reproduction.pdf` uploaded; a **Milestone 18** grade item
+(5231293, 100 points) added to *Final Project: Milestones*, whose even weight
+distribution now gives all eighteen items 5.5556; a **Milestone 18** assignment
+(folder 1693387) created on M17's pattern: due and end Fri Dec 11, 11:59 PM ET, PDF
+only, instructions linking the PDF. The Schedule module only links the website.
+**Not done (messages to students, held for Davi):** the published Nov 30 "Important
+Dates" announcement still lists the Dec 2 package exchange and no M18; the scheduled
+Dec 7 one lists no M18; no announcement of the change has been posted.
+The auto-commit's full-site render (fb53661) pruned 111 deck assets under
+`docs/site_libs/revealjs` and `quarto-diagram`; they were restored from 6749a5b.
 **Check before Mon Dec 7:** each package's permission determination before it
 travels (an IRB-governed dataset may not be shareable with a classmate, and then the
 reproducer runs what the access recipe and code allow).
