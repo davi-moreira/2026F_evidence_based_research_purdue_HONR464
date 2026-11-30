@@ -12,12 +12,12 @@ colleague who cold-runs it.*
 A clean run is a single, uninterrupted execution of your notebook from an empty
 kernel, top to bottom, that reproduces every number you report with no human
 touching anything in between. It is the difference between believing your package
-works and knowing it does. Everything in your M17 package, its cold runs, and
-its two blocking gates rests on this passing.
+works and knowing it does. Everything in your M17 package, your own cold run,
+its two blocking gates, and your colleague's M18 rerun rests on this passing.
 
-Do it *before* you hand the package to anyone. The whole point of the exchange is
-that a stranger runs it cold; you do not want them discovering a break you could
-have caught yourself.
+Do it *before* you hand the package in. The whole point of M18 is that a colleague
+runs it cold; you do not want them discovering a break you could have caught
+yourself.
 
 ## The checklist
 
@@ -50,8 +50,8 @@ Run through every line. A single unchecked box means the package is not yet clea
 
 ## The five package sins (kill them here)
 
-These are the recurring breaks a clean run exposes. Find and fix each before the
-exchange.
+These are the recurring breaks a clean run exposes. Find and fix each before you
+submit the package.
 
 | Sin | What it looks like | Fix |
 |---|---|---|
@@ -61,7 +61,7 @@ exchange.
 | **Undocumented exclusion** | rows dropped with no reason recorded | State the rule and its rationale in the data dictionary and decision log. |
 | **Stale data / output** | notebook reads an old file, or shows an old pasted figure | Re-point to current data; regenerate every figure in the run. |
 
-## The self-test before the exchange
+## The self-test before you submit
 
 The strongest version of this checklist is a rehearsal of the real thing:
 
@@ -92,5 +92,5 @@ you feel.
 *Part of the reproducibility package. See also:
 [README_template.md](README_template.md) · [seed_policy.md](seed_policy.md) ·
 [replication_report_template.md](replication_report_template.md) (retired by
-D91, kept as the record; M17's cold-run report replaced it) ·
+D91, kept as the record; since D93 the M18 reproduction report replaced it) ·
 [reproducibility_capsule_template.md](reproducibility_capsule_template.md).*

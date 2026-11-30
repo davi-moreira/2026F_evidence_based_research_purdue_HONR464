@@ -6,8 +6,9 @@ presents every time and every student has an individual speaking or review role;
 formats are deliberately varied so "presenting" never calcifies into one genre.
 Under the studio-Friday rhythm, most presentations happen inside the Friday work
 block (20–50 min); a few sit on Mon/Wed lecture days where hard dates force it
-(the Week 12 practice presentations, the Week 15 package exchange), M6 and M16 run
-asynchronously, and the URC Expo (Tue Nov 17) is a scheduled performance event and a
+(the Week 12 practice presentations, the Week 15 Wednesday peer defense of your own
+package), M6 and M16 run asynchronously, M18 is a written peer reproduction report
+forwarded to the package's author (D93), and the URC Expo (Tue Nov 17) is a scheduled performance event and a
 Final Project **Poster Presentation at the Purdue Undergraduate Research
 Conference** score. Since D91 the conference block follows QM 47400's post-lock
 sequence (M11–M16); M15 confirms the Expo presentation and M16 is the written
@@ -20,7 +21,7 @@ treat `course_config.yaml` + `PROJECT_MILESTONES.md` as the source of truth and
 this file as the presentation-format overlay on top of them.
 
 Meeting numbers `M2…M43` are MEETINGS (calendar backbone); milestone IDs are
-`M1…M17` (D91). Dates are the v2 backbone from `planning/MEETING_SCHEDULE.csv`.
+`M1…M18` (D91, D93). Dates are the v2 backbone from `planning/MEETING_SCHEDULE.csv`.
 
 Legend: dev = in-class development meetings · pres = presentation/review moment ·
 due = submission (11:59 PM unless noted) · rev = revision path (standing policy in
@@ -45,7 +46,8 @@ for up to half the lost points).
 | M14 | **LinkedIn invitation** — the public post, copied from the official program | M34 | public post | Sun Nov 15 | none (completion) |
 | M15 | **URC Expo** (Tue Nov 17: present your poster; the live presentation is scored there) — photo in front of the poster | M35 | Expo (Tue Nov 17) | Tue Nov 17 | none (completion) |
 | M16 | **Conference reflection** — the survey (M36, async) and the plan to improve and complete the research (M37, async) | M36–M37 | async | Mon Nov 23 | eligible |
-| M17 | **In-class package exchange** (M39) — you cold-run a colleague's package from their written instructions and hand them a threat-ranked report; repair block, two blocking gates and second clean run at the studio (M40) | M38–M40 | M39 (Wed) + M40 (studio) | Sun Dec 6 | eligible |
+| M17 | **Your own cold run + peer defense of your package** (D93) — you cold-run your own package as a solo proxy (M38), audit it for the five sins and defend it to peers (M39), then repair it against your own run and clear the two blocking gates and the second clean run at the studio (M40); no package exchange | M38–M40 | M39 (Wed) + M40 (studio) | Sun Dec 6 | eligible |
+| M18 | **Peer reproduction report** (D93) — after the M17 deadline you are assigned one colleague's submitted package, rerun it cold from its written instructions alone, and write a number-by-number reproduction report with a verdict; the report is forwarded to the package's author | M41–M43 | written report, forwarded to the author | **Fri Dec 11** | none (closes the term) |
 | — | **Evidence Defense** (D54: in-class practice, no grade weight) — oral defense (claims, choices, verification) + cross-examination where every non-defender asks ≥1 ledger-grounded question; the Week 15–16 Wednesday blocks | M40–M42 | M42–M43 (Mon/Wed/Fri) | **Fri Dec 11** | none (terminal) |
 
 ## Presentation-format variety audit
@@ -56,8 +58,9 @@ recorded statement + board replies (M6), clinic/consults, protocol cross-review,
 five-audit red-team (M10), the poster production labs (M11), pitches under typed
 questioning (M12), written peer review asked live at the practice presentations
 (M13), the public invitation (M14), **public conference (the URC Expo, M15)**, the
-reflection survey and plan (M16), and the in-class package exchange (M17), which
-closes the chain.
+reflection survey and plan (M16), the solo cold run and peer defense of your own
+package (M17), and the written peer reproduction of a colleague's package (M18,
+D93), which closes the chain.
 **No format repeats in consecutive milestones**, satisfying the "vary the studio"
 guardrail in `COURSE_MASTER_PLAN.md`.
 
@@ -68,7 +71,8 @@ walkthrough (M5) → 90-sec recorded async (M6) → clinic/workshop (M7) →
 cross-review (M8) → 60-sec technical (M9) → structured five-audit red-team (M10) →
 the poster production labs (M11) → the three-layer pitch under questioning (M12) → the
 practice presentation answering classmates' questions (M13) → **public conference
-at the URC Expo (M15)** → the in-class package exchange (M17), the chain's close.
+at the URC Expo (M15)** → the peer defense of your own package (M17); the chain
+closes on the written peer reproduction (M18, D93).
 Stakes and polish rise monotonically; format length does not — compression is
 trained as its own skill, and the terminal artifacts (the Nov 8 print file and the
 Expo itself) carry no revision window.

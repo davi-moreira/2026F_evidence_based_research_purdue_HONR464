@@ -80,6 +80,8 @@ verification is named, not vague. The remaining concern is honest.
 
 1. **Every notebook session and every milestone appends.** A session where you
    used AI and left the ledger empty is incomplete, the same as a missing answer.
+   At M18, AI help is optional: if you rerun your colleague's package without AI,
+   one row records that the reproduction was done without AI.
 2. **One task per row.** If a prompt did two jobs, it gets two rows so each can
    be verified on its own.
 3. **The verification column is never blank and never "looks right."** Name a

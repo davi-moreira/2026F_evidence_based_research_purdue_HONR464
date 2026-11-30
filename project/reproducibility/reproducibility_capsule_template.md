@@ -2,7 +2,7 @@
 
 *The frozen, self-contained bundle that lets anyone rebuild your findings after the
 course ends. You assemble it as the reproducible package of
-[course milestone M17 — Reproducible Package and the Peer Cold Run](../../_research_project/2026Fall/milestone_17_package_and_cold_run.md)
+[course milestone M17 — Reproducible Package and Your Own Cold Run](../../_research_project/2026Fall/milestone_17_package_and_cold_run.md)
 and finalize it inside your M17 submission. A capsule is complete when a
 competent stranger, with only what is inside it, can reproduce your headline
 number and read every claim back to its evidence.*
@@ -95,12 +95,17 @@ then disproves.
 - **At M17, Monday**, you assemble the capsule and run it cold yourself, labeled
   "solo proxy; external cold run pending." Some components may still be
   tightening.
-- **At M17, Wednesday**, a colleague runs it in class from your written
-  instructions alone and writes you a cold-run report.
-- **At M17, Friday**, you repair it against that report, clear the two blocking
-  gates, and make the second clean run after your last change. The capsule is
-  then frozen and submitted (Sunday, December 6, 11:59 PM). M17 closes the
-  chain, so the capsule you submit is the one that stands.
+- **At M17, Wednesday**, you audit it in class for the five package sins and
+  defend it to your peers. Nobody else runs it yet.
+- **At M17, Friday**, you repair it against your own cold run, clear the two
+  blocking gates, and make the second clean run after your last change. The
+  capsule is then frozen and submitted (Sunday, December 6, 11:59 PM), and the
+  capsule you submit is the one that stands.
+- **At M18, in Week 16**, a colleague reruns your submitted capsule cold, from
+  your written instructions alone, for
+  [course milestone M18 — Peer Reproduction: Rerun a Colleague's Results](../../_research_project/2026Fall/milestone_18_peer_reproduction.md).
+  Their reproduction report is forwarded to you as feedback. (D93 moved this run
+  out of Week 15; there is no in-class package exchange.)
 
 ## Quality bar
 

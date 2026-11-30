@@ -100,14 +100,15 @@ Three uses, all inside the Ask → Verify → Document loop.
 
 ---
 
-## The five milestone touchpoints
+## The six milestone touchpoints
 
-Most role use is optional support. At five milestones a specific role is the
+Most role use is optional support. At six milestones a specific role is the
 named touchpoint, and a named output section goes into your **AI Research
 Ledger** (`ai_resources/ai_research_ledger_template.md`). Consulting it is
 **required** at four of them. At M11 the Poster Critic gives an optional last
 reading of the final poster; its required run is on the poster draft at M10
-(D90). Milestone definitions are the chain in `planning/PROJECT_MILESTONES.md`
+(D90). At M18 the Reproducibility Auditor is optional help, alongside your own
+assistant, while you rerun a colleague's package (D93). Milestone definitions are the chain in `planning/PROJECT_MILESTONES.md`
 and `course_config.yaml milestones:`.
 
 | Milestone | Due | Required role(s) | What you submit to the role |
@@ -116,7 +117,8 @@ and `course_config.yaml milestones:`.
 | **M8** — Clean-restart verified analysis | Fri Oct 16 | Prediction & Leakage Auditor | Your verified analysis, focusing on any out-of-sample / prediction claim |
 | **M9** — Robustness audit | Fri Oct 23 | Robustness & Sensitivity Reviewer | Your claim-and-evidence table with the pre-listed robustness checks you ran |
 | **M11** — Final poster (the print file) | Sun Nov 8, 11:59 PM | Poster Critic (optional last reading) | Your final poster before it goes to print: what a visitor would conclude from the board alone |
-| **M17** — Reproducible package and the peer cold run | Sun Dec 6, 11:59 PM | Reproducibility Auditor | Your own package, before the in-class package exchange |
+| **M17** — Reproducible Package and Your Own Cold Run | Sun Dec 6, 11:59 PM | Reproducibility Auditor | Your own package, before you submit it |
+| **M18** — Peer Reproduction: Rerun a Colleague's Results | Fri Dec 11, 11:59 PM | Reproducibility Auditor (optional, alongside your own assistant) | The colleague's package you were assigned, with your rerun records: what its instructions leave out, and whether each poster number and its uncertainty came back |
 
 Each of these five role files carries a **"Milestone scope"** statement naming
 the artifact submitted and the ledger section the output feeds. Requiring the
@@ -144,7 +146,7 @@ Student Use, and Instructor Use.
 | `roles/prediction_leakage_auditor.md` | Leakage, baseline, held-out honesty, metric choice **(M8 touchpoint)** | Weeks 7–8 · M7/M8 |
 | `roles/robustness_sensitivity_reviewer.md` | Specification robustness and sensitivity of a claim **(M9 touchpoint)** | Week 9 · M9 |
 | `roles/poster_critic.md` | Claim boundary, untraceable numbers, uncertainty, data-ink **(M10 required; M11 optional last reading)** | Weeks 10–11 · M10/M11 |
-| `roles/reproducibility_auditor.md` | Whether a package reproduces from scratch **(M17 touchpoint)** | Week 15 · M17 |
+| `roles/reproducibility_auditor.md` | Whether a package reproduces from scratch **(M17 touchpoint; M18 optional)** | Weeks 15–16 · M17/M18 |
 | `roles/research_note_reviewer.md` | Research-note structure, uncertainty/limitations, claim traceability | Week 9 · M9 |
 | `roles/ai_research_team_orchestrator.md` | Which roles to consult next — a level-4 planning aid, not an agent | Week 16 |
 

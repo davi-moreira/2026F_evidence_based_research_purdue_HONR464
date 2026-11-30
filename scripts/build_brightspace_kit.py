@@ -537,7 +537,7 @@ def gradebook_spec(config: dict) -> str:
             "Final Project",
             "One category with the same five QM474 component items, re-shared "
             "by D79 so Milestone Deliverables carries 33 course points; "
-            "Milestone Deliverables contains M1-M17 (D91)",
+            "Milestone Deliverables contains M1-M18 (D91, D93)",
         ),
     }
     # The retired Student Research Lead category is registered ONLY when the
@@ -723,12 +723,12 @@ def gradebook_spec(config: dict) -> str:
         f"| **Total** | **{round(fp_project_total, 2):.2f}%** | "
         f"**{fp_course_total}%** | | |",
         "",
-        "Do not create a top-level Final Project Milestones category. M1-M17 "
+        "Do not create a top-level Final Project Milestones category. M1-M18 "
         "are the source scores for the Milestone Deliverables item inside the "
         "single Final Project category. Enter that item as the equal-weight "
-        "mean of all seventeen 0-100 milestone scores (M14 and M15 are scored "
+        "mean of all eighteen 0-100 milestone scores (M14 and M15 are scored "
         "on completion, 100 or 0, with M14's 50 for a published post missing a "
-        "required element). Keep the seventeen "
+        "required element). Keep the eighteen "
         "numeric source items for feedback without giving them additional "
         "weight; use a calculated item when available or enter the verified "
         "mean manually.",
@@ -801,7 +801,7 @@ def gradebook_spec(config: dict) -> str:
         "## Items inside each category",
         "",
         f"- **Final Project → Milestone Deliverables** — {len(config['milestones'])} "
-        "source items, M1 through M17, each with the due date below; the "
+        "source items, M1 through M18, each with the due date below; the "
         "component score is their equal-weight mean.",
         "- **Final Project → Peer Evaluation** — one confidential per-student "
         "score, built in Brightspace as two items under manually assigned "

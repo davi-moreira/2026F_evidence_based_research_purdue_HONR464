@@ -2,9 +2,11 @@
 
 > **Retired by D91 (2026-10-26) — kept as the record.** No research brief or
 > research note is collected after the Expo this edition. Week 15 is
-> [course milestone M17 — Reproducible Package and the Peer Cold Run](../../_research_project/2026Fall/milestone_17_package_and_cold_run.md):
-> Wednesday holds the in-class package exchange and Friday is the repair
-> studio, so the table read and the brief deadline below are not run. The
+> [course milestone M17 — Reproducible Package and Your Own Cold Run](../../_research_project/2026Fall/milestone_17_package_and_cold_run.md):
+> Wednesday holds the five-sin audit lab and the peer defense of your own
+> package, and Friday is the repair studio (D93 moved the colleague's rerun of
+> your package to M18, in Week 16), so the table read and the brief deadline
+> below are not run. The
 > content is left intact.
 
 *The one-page brief a decision-maker reads in 90 seconds. Governs

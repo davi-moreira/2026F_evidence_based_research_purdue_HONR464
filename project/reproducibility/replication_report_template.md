@@ -2,12 +2,13 @@
 
 > **Retired by D91 (2026-10-26) — kept as the record.** The anonymized
 > replication and red-team report, due the Sunday of the async module week, is
-> not collected this edition. What replaced it is the cold-run report you write
-> on a colleague's package at the in-class package exchange of
-> [course milestone M17 — Reproducible Package and the Peer Cold Run](../../_research_project/2026Fall/milestone_17_package_and_cold_run.md):
-> whether the headline number and its uncertainty came back, every question the
-> run raised, and every missing instruction, ranked by how much each threatens
-> the result. Sections 2, 3, and 9 below remain a useful checklist for that
+> not collected this edition. What replaced it is the reproduction report you
+> write on a colleague's package in
+> [course milestone M18 — Peer Reproduction: Rerun a Colleague's Results](../../_research_project/2026Fall/milestone_18_peer_reproduction.md)
+> (D93, 2026-11-30; D91 had placed that report at an in-class package exchange
+> inside M17): whether every poster number and its uncertainty came back, every
+> stall and missing instruction, ranked by how much each threatens the result,
+> and your verdict. Sections 2, 3, and 9 below remain a useful checklist for that
 > report; the template is otherwise left intact and not applied.
 
 *The report you write after trying to rebuild a peer's findings from their package

@@ -183,11 +183,11 @@ lines held in the injected `### 📣 My Report Plan` cell. The full ruling is
 
 ## 3. Milestone grading cadence
 
-Seventeen milestones (**M1–M17**), one graded artifact each, on a **studio
+Eighteen milestones (**M1–M18**, D93), one graded artifact each, on a **studio
 kickoff → develop → work it at the Friday studio → submit Sunday → revise where
 eligible** cadence. D55 put every deadline on a Sunday at 11:59 PM except the
-four the conference block pins to weekdays (M12, M13, M15, M16; D91) and the two
-D66 moved off a holiday weekend. Due dates are fixed in
+four the conference block pins to weekdays (M12, M13, M15, M16; D91), the two
+D66 moved off a holiday weekend, and M18, due on the last class Friday (D93). Due dates are fixed in
 `course_config.yaml milestones:`:
 
 | M1 Sun Aug 30 · **M2 Mon Sep 7 (Labor Day)** · M3 Sun Sep 13 · M4 Sun Sep 20 ·
@@ -196,24 +196,28 @@ M8 Sun Oct 18 · M9 Sun Oct 25 · M10 Sun Nov 1 ·
 **M11 Sun Nov 8, 11:59 PM (the final poster = the print file; terminal)** ·
 **M12, M13, M14 Sun Nov 15 (D92)** ·
 **M15 Tue Nov 17 (Expo day)** · **M16 Mon Nov 23 (async)** ·
-M17 Sun Dec 6 (the final milestone) |
+M17 Sun Dec 6 · **M18 Fri Dec 11 (Week 16; the final milestone, D93)** |
 
 D91 (2026-10-26) rebuilt the conference block and made the chain M1–M17 again:
 the number M17 now means the Studio 11 reproducible package, not the
-release-and-final-chapter milestone D54 retired. Week 16 still carries no
-milestone, and the last Friday, Dec 11, is the course-closing reflection session,
-collected under participation.
+release-and-final-chapter milestone D54 retired. D93 (2026-11-30) split M17 in
+two: M17 keeps the package and the author's own solo cold run, and the new
+**M18, Peer Reproduction**, reruns a colleague's submitted package in Week 16.
+Week 16 therefore collects one milestone (amending D54), and the last Friday,
+Dec 11, is still the course-closing reflection session, collected under
+participation; M18 is due that night.
 
 - **Return feedback within 3 days** of each milestone.
 - **Revision window: 7 days** from feedback, for up to half the lost points, on
-  every milestone **except the terminal one** (M11, the print file) and M14 (an
-  invitation is useful only before the Expo). The Peer Review score from M13's
+  every milestone **except the terminal one** (M11, the print file), M14 (an
+  invitation is useful only before the Expo), and M18 (it closes the term, D93). The Peer Review score from M13's
   rubric is final once the practice presentations have run. The live Expo
   presentation is separately terminal inside Final Project's Poster
   Presentation at the Purdue Undergraduate Research Conference item. For those
   terminal scores, the deadline governs.
-- **The carry-forward record (D80/D82)** applies from M4 on **except M12–M16**;
-  numbered requests issued in those weeks are answered at M17.
+- **The carry-forward record (D80/D82)** applies from M4 on **except M12–M16
+  and M18** (D93); numbered requests issued in the M12–M16 weeks are answered
+  at M17.
 - Every submission must append an **AI Research Ledger** entry (8 fields) and
   update the cumulative **Research Project Dossier**. A missing ledger entry
   scores the affected student's individual Craft/ledger row specified in the
@@ -327,7 +331,7 @@ reciprocal. Do not mix Peer Evaluation with M13 Peer Review. Use
 rating conversion, missing-rating rule, and moderation record.
 
 **Gradebook operation.** Milestone Deliverables is the equal-weight mean of the
-seventeen M1–M17 scores (M14 and M15 are scored on completion). An approved group
+eighteen M1–M18 scores (M14 and M15 are scored on completion; D93). An approved group
 submits one shared artifact naming
 every member. Enter shared rubric-row scores in common and score requirements
 marked individual per student; a milestone score may differ only on those
@@ -345,7 +349,7 @@ Milestone briefs and rubrics are authored **one file per milestone** in
 **copy-paste-ready into Brightspace** (one Brightspace page per milestone). Each
 Friday, present the week's brief from Brightspace at the studio kickoff.
 
-The active **M1–M17** briefs are in place. Machine anchors and due dates are
+The active **M1–M18** briefs are in place (D93 added M18). Machine anchors and due dates are
 validated by `scripts/validate_milestones.py`.
 
 ---
@@ -353,8 +357,9 @@ validated by `scripts/validate_milestones.py`.
 ## 5. GenAI Studio setup — DO THIS BEFORE THE SEMESTER
 
 Purdue GenAI Studio (<https://genai.rcac.purdue.edu>) is the course's reviewer
-bench. Each of five milestones names a reviewer role; consulting it is required
-at four of them, and at M11 it is an optional last reading (D90):
+bench. Each of six milestones names a reviewer role; consulting it is required
+at four of them, at M11 it is an optional last reading (D90), and at M18 it is
+optional help on the colleague's package (D93):
 
 | Milestone | Required reviewer role |
 |---|---|
@@ -362,7 +367,8 @@ at four of them, and at M11 it is an optional last reading (D90):
 | M8  | Prediction & Leakage Auditor |
 | M9  | Robustness & Sensitivity Reviewer |
 | M11 | Poster Critic (optional last reading of the final poster; the required run is at M10, on the draft) |
-| M17 | Reproducibility Auditor (the student's own package, before the in-class exchange) |
+| M17 | Reproducibility Auditor (the student's own package, before it is submitted) |
+| M18 | Reproducibility Auditor (optional, alongside the student's own assistant, on the colleague's package being rerun; D93) |
 
 Before the first class:
 
@@ -424,29 +430,45 @@ reflection protocol was retired by D91 and is kept as the record.
 
 ---
 
-## 7. The M17 peer cold run
+## 7. The M18 peer reproduction (Week 16)
 
-The peer cold run takes place in class during Week 15 and feeds M17 (D91 moved
-the package, the cold run, and the two blocking gates here from the retired M13
-lock). Run the week as follows:
+D91 moved the package, the cold run, and the two blocking gates to Week 15 from
+the retired M13 lock. **D93 (2026-11-30) split that work in two:** M17 (Week 15)
+collects only the author's own package and solo cold run, and the colleague's
+rerun becomes **M18 — Peer Reproduction: Rerun a Colleague's Results**, in
+Week 16. There is no in-class package exchange. Run the two weeks as follows:
 
-1. On Monday each student assembles a **reproducibility package** (clean-run
-   Colab notebook + data or access recipe + environment record + README +
-   licence and permissions note + decision log + dated frozen manifest,
-   SEED = 464) and runs it cold themselves, labeled "solo proxy; external cold
-   run pending."
-2. On the Week-15 Wednesday, colleagues exchange packages and run each other's
-   capsule from the written instructions alone while the author remains silent.
-3. Each runner writes a cold-run report: whether the headline result and its
-   uncertainty reproduce, every question the instructions forced them to ask, and
-   every missing instruction, ranked by threat.
-4. Friday is the repair block: repairs against the report, the two **blocking
-   gates** (Gate 1, the author self-reproduction log of every poster number and
-   bound; Gate 2, the release preflight), and the second clean run. M17 is due
-   Sun Dec 6, 11:59 PM, and is one of the seventeen scores in Final Project's
-   Milestone Deliverables item; there is no separate replication category. A
+1. **Week 15, Monday:** each student assembles a **reproducibility package**
+   (clean-run Colab notebook + data or access recipe + environment record +
+   README + licence and permissions note + decision log + dated frozen
+   manifest, SEED = 464) and runs it cold themselves, labeled "solo proxy;
+   external cold run pending."
+2. **Week 15, Wednesday** keeps its lesson: the five-sin capsule audit lab and
+   peer defense, each student on their own package.
+3. **Week 15, Friday** is the repair block: repairs against the student's own
+   cold run, the two **blocking gates** (Gate 1, the author self-reproduction
+   log of every poster number and bound; Gate 2, the release preflight), and the
+   second clean run after the last edit. M17 is due Sun Dec 6, 11:59 PM. A
    submission missing either gate record, or with a row still marked blocking,
    is returned rather than graded.
+4. **After the M17 deadline**, assign each student one colleague's submitted
+   M17 package (nobody receives their own) and share it with them.
+5. **Week 16:** each student reproduces the colleague's results cold, in a
+   clean environment, from the written instructions alone. AI help is optional
+   (the GenAI Studio Reproducibility Auditor or the student's own assistant):
+   every AI-assisted step gets an AI Research Ledger row with its verification,
+   or one row records that the reproduction was done without AI. The report,
+   `lastname_m18.pdf`, holds the setup record, a number-by-number table of
+   every poster number and its uncertainty against the rerun value, every stall
+   and missing instruction ranked by threat, and a verdict (reproduced /
+   reproduced after documented workarounds / partly reproduced / not
+   reproduced). M18 is due Fri Dec 11, 11:59 PM; it carries no carry-forward
+   record and is not revision-eligible.
+6. **Forward each M18 report to the author** of the package it reran, as
+   feedback.
+
+M17 and M18 are two of the eighteen scores in Final Project's Milestone
+Deliverables item; there is no separate replication category.
 
 ---
 
@@ -461,13 +483,14 @@ lock). Run the week as follows:
   question: with the SRL score gone, the only graded live performance left in
   the course is the Expo presentation scored with the M15 brief's live rubric,
   worth 30% of a 12-point component since D79, which is **3.6 course points**.
-- **Fri Dec 11 — the course-closing reflection session.** No milestone is
-  collected. The reflection is written in the room and submitted by 11:59 PM,
+- **Fri Dec 11 — the course-closing reflection session.** M18, the peer
+  reproduction report, is due that night at 11:59 PM (D93). The reflection is written in the room and submitted by 11:59 PM,
   scored under **Participation** as one credit; Studio 12's feedback survey
   closes the same night.
 - **End-of-term wrap:**
-  1. Grade M17 and the course reflection (the reflection is a Participation
-     credit, due Fri Dec 11), and enter the Instructor/TA Evaluation score from
+  1. Grade M17, M18 and the course reflection (the reflection is a
+     Participation credit, due Fri Dec 11), forward each M18 report to the
+     author of the package it reran, and enter the Instructor/TA Evaluation score from
      the M11 final poster (the print file). No lecture notebook is collected (D79).
   2. **Archive the course:** confirm the site is rendered and pushed
      (`quarto render` → commit `docs/` → push), the instructor material is synced

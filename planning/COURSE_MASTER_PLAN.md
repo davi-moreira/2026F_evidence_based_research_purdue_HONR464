@@ -75,8 +75,9 @@ what the studios built. Week 1's Monday is the instructor-led orientation, the
 one other exception. Course milestone M(n) presents book Milestone (n+1)
 through M16 (`planning/COURSE_BOOK_CROSSWALK.yml`). **D54 retired M17**: Week 16
 teaches Studio 12 but collects nothing, and its Friday is the course-closing
-reflection. *(Superseded for Weeks 11–15 by D50 and D91: the current chain is in
-the table below, M1–M17.)* **D55**: a milestone is worked at its Friday studio and due the
+reflection. *(Superseded for Weeks 11–15 by D50 and D91, and for Week 16 by D93,
+which adds M18, the peer reproduction, due Fri Dec 11: the current chain is in
+the table below, M1–M18.)* **D55**: a milestone is worked at its Friday studio and due the
 Sunday after, 11:59 PM.
 
 | Wk | Studio (notebook) | Lec | Milestone · due | The week's research decision |
@@ -95,8 +96,8 @@ Sunday after, 11:59 PM.
 | 12 | Conference block: presentation preparation, peer review, studio work time (`nb12`) | 2 | M12, M13, M14 · all Sun Nov 15 (D92) | Can I say this work in thirty seconds, ninety, and two minutes — and take the hard question? |
 | 13 | The public test: practice presentations + the Expo (`nb13`; D92) | 1 | M15 · Tue Nov 17 (Expo photo) | What does a room of strangers ask that I had not prepared for? |
 | 14 | Async reflection: the conference, the audience, and the plan (`nb14`) | 0 | M16 · Mon Nov 23 (async; survey Fri Nov 20 + plan Mon Nov 23) | What did the audience teach me, and what work remains to make the claim stronger? |
-| 15 | S11 Reproduce and package (`nb15`) | 2 | M17 · Sun Dec 6 (the final milestone) | Does my work reproduce from a clean package in a stranger's hands? |
-| 16 | S12 Release and direct the next cycle (`nb16`) | 2 | — (Fri Dec 11 is the course-closing reflection, under participation) | Do I release or withhold pending a named repair, and what should the next study ask? |
+| 15 | S11 Reproduce and package (`nb15`) | 2 | M17 · Sun Dec 6 (the package and your own cold run; D93) | Does my work reproduce from a clean package in a stranger's hands? |
+| 16 | S12 Release and direct the next cycle (`nb16`) | 2 | M18 · Fri Dec 11 (peer reproduction of a colleague's package, the final milestone; D93). Fri Dec 11 is also the course-closing reflection, under participation | Do I release or withhold pending a named repair, and what should the next study ask? |
 
 ## 3. The lecture format — the ten-minute lab meeting *(D74, amended D75)*
 
@@ -242,7 +243,7 @@ through a fixed set of moves:
 roles at designated milestones (`genai_studio.student_touchpoints`, D41): **M5 Causal
 Identification Skeptic** (route declaration), **M8 Prediction & Leakage
 Auditor**, **M9 Robustness & Sensitivity Reviewer**, **M11 Poster Critic**
-(optional last reading of the final poster), **M17 Reproducibility Auditor** (D91). Gemini remains the
+(optional last reading of the final poster), **M17 Reproducibility Auditor** (D91), and the same role as optional help at **M18**, the peer reproduction (D93). Gemini remains the
 primary in-notebook tool; the reviewer bench is an adversarial second opinion the
 student must answer, not obey. Studio capability is implemented only at levels
 1–4 (prompted role → custom model → RAG assistant → sequential workflow); a
@@ -256,7 +257,7 @@ literature map · MIDA design declaration · data and measurement documentation 
 reproducible Colab notebook · declared analysis protocol · claim–evidence table ·
 robustness and diagnostic record · AI Research Ledger · poster and presentation
 materials · replication record · research note. The dossier accumulates across
-all seventeen milestones (D91); the AI Research Ledger threads through every one. The
+all eighteen milestones (D91, D93); the AI Research Ledger threads through every one. The
 full milestone chain — develop → present → submit → revise cadence, kickoff
 rules, dossier mapping, and the M11 terminal print file — lives in
 `planning/PROJECT_MILESTONES.md`.
@@ -324,7 +325,7 @@ before shared work begins. With four students, at most one group of two
 may be approved. Approvals must preserve at least three active
 projects for Peer Review and allow two observers per individual researcher plus
 at least one evaluation submission per student. Milestone Deliverables is the
-equal-weight mean of M1–M17 (D91). Group members receive common scores on shared rubric
+equal-weight mean of M1–M18 (D91, D93). Group members receive common scores on shared rubric
 rows, while requirements marked individual are scored per member; recorded
 milestone scores may differ only on those rows. Peer Evaluation uses actual
 confidential ratings: every teammate for a group project, or two assigned project peers for
@@ -358,7 +359,7 @@ contrast; hybrid when the design has stages — D41). Course adoption is machine
 **crosswalk** (`planning/COURSE_BOOK_CROSSWALK.yml`, schema 1.1) maps every
 lesson to exactly one home milestone (40-lesson bijection), fires every
 studio checkpoint, and carries the D40 naming bridge (course milestones
-M1–M17 present book Milestones 1–11 as versions; no course milestone presents Book Milestone 12). Studio↔week alignment is
+M1–M17 present book Milestones 1–11 as versions; M18 presents none (D93), and no course milestone presents Book Milestone 12). Studio↔week alignment is
 §2's table; per-lesson detail is the generated `planning/BOOK_MAP.md` and
 the For Instructors adoption table.
 

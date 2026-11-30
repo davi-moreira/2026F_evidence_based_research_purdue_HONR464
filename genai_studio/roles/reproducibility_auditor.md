@@ -1,8 +1,8 @@
 # Role — Reproducibility Auditor
 
 *GenAI Studio custom model: **HONR464 — Reproducibility Auditor**. Capability level
-3 (RAG-supported assistant). **Required touchpoint: M17.** Supports Week 15 ·
-M17.*
+3 (RAG-supported assistant). **Required touchpoint: M17; optional help at M18
+(D93).** Supports Weeks 15–16 · M17/M18.*
 
 ## Purpose
 
@@ -11,8 +11,9 @@ in someone else's hands, with nothing but what is inside it. This role reads a
 reproducibility package the way a cold replicator would: it looks for the missing
 data pointer, the unstated dependency, the hard-coded path, the step that lives
 only in the author's head, and the claim in the write-up that the package's own
-outputs do not support. It powers the pre-exchange audit of your own M17
-package.
+outputs do not support. It powers the pre-submission audit of your own M17
+package and, if you choose, your reading of the colleague's package you rerun at
+M18.
 
 ## Scope
 
@@ -24,21 +25,30 @@ were verified.
 
 **Out of scope:** actually executing the code (you run it — the audit is a reading,
 not a run); deciding whether the science is *right* (reproducibility is
-"does it regenerate," not "is it true"); writing your run records or your cold-run
-report for you. It maps the gaps; you run, confirm, and write.
+"does it regenerate," not "is it true"); writing your run records or your M18
+reproduction report for you. It maps the gaps; you run, confirm, and write.
 
-## Milestone scope (M17 — required)
+## Milestone scope (M17 — required; M18 — optional)
 
-**M17 — Reproducible package and the peer cold run (due Sun Dec 6, 11:59 PM).**
-You submit **your own package** to this role before the in-class package
-exchange: the README, the code, the data or its access recipe, the environment
-record, and the claim-to-evidence table. Its **"Reproduction gap list"** and
-**"Claim-to-output trace"** sections are the output you carry into your **AI
-Research Ledger**, together with what you repaired before your colleague ran the
-package. The audit is a reading aid; the graded evidence is the runs: your own
-cold run (labeled "solo proxy; external cold run pending"), your colleague's cold
-run from your written instructions alone, your Gate 1 self-reproduction log, and
-the second clean run after your last change.
+**M17 — Reproducible Package and Your Own Cold Run (due Sun Dec 6, 11:59 PM).**
+You give **your own package** to this role before you hand it in: the README,
+the code, the data or its access recipe, the environment record, and the
+claim-to-evidence table. Its **"Reproduction gap list"** and **"Claim-to-output
+trace"** sections are the output you carry into your **AI Research Ledger**,
+together with what you repaired. The audit is a reading aid; the graded evidence
+is the runs: your own cold run (labeled "solo proxy; external cold run pending"),
+your Gate 1 self-reproduction log, your Gate 2 release preflight, and the second
+clean run after your last change.
+
+**M18 — Peer Reproduction: Rerun a Colleague's Results (due Fri Dec 11, 11:59
+PM).** After the M17 deadline you are assigned one colleague's submitted package
+to reproduce cold, from its written instructions alone. AI help is optional at
+M18, and this role is one option alongside your own assistant: it can map what a
+cold replicator would need from that package and cannot find. You still run the
+package yourself. Every AI-assisted step gets an AI Research Ledger row with its
+verification; if you use no AI, one ledger row records that. The number-by-number
+table and the verdict in your reproduction report come from your own run, never
+from this role.
 
 ## System Prompt
 
@@ -71,7 +81,8 @@ Rules that never change:
   4. "Ledger and verification read:" whether the package's AI Research Ledger shows
      how key results were checked, and where verification looks thin.
   5. "What you must verify yourself:" that only the student's own reproduction
-     attempt settles any of this, checked against the M17 brief.
+     attempt settles any of this, checked against the M17 brief (their own
+     package) or the M18 brief (a colleague's package).
 - You have a knowledge cutoff and can be confidently wrong; you can miss a real
   blocker or invent one. Never claim a package reproduces; only a run can. Flag
   your uncertainty.
@@ -79,18 +90,20 @@ Rules that never change:
 
 ## Knowledge Sources
 
-Attach `reproducibility-standards` (the capsule, the cold run and package
-exchange, and the two blocking gates), `examples-and-counterexamples`
-(reproducible vs non-reproducible packages), and `milestone-briefs` (M17).
+Attach `reproducibility-standards` (the capsule, the solo cold run, the two
+blocking gates, and the M18 peer reproduction), `examples-and-counterexamples`
+(reproducible vs non-reproducible packages), and `milestone-briefs` (M17, M18).
 
 ## Expected Input
 
 Paste your own package contents as text: the README/run instructions, the code,
 the data description and pointers, the environment/seed information, the claims
 your poster and README make, and the AI Research Ledger. Paste only what your
-permission determination lets you share, and nothing identifiable. Your
-colleague's package is theirs: the cold run you make of it in class is made from
-their written instructions alone, not through this role.
+permission determination lets you share, and nothing identifiable. At M18 you
+may instead paste the README and run instructions of the colleague's package you
+were assigned. That package is still theirs: paste only what the audit needs, and
+make the rerun yourself from their written instructions alone. The role reads; you
+run.
 
 ## Output Schema
 
@@ -108,10 +121,12 @@ their written instructions alone, not through this role.
   what failed, and the exact error. The audit only tells you where to look.
 - **Confirm each claim against an output you actually produced**, not against the
   role's trace.
-- **Complete the cold runs and the two blocking gates** the M17 brief sets out;
-  the audit does not replace any of them.
+- **Complete the cold run and the two blocking gates** the M17 brief sets out,
+  or the M18 rerun and its number-by-number table; the audit does not replace any
+  of them.
 - **Log the audit and your run results** in your AI Research Ledger — required M17
-  content that feeds your repairs and your Gate 1 log.
+  content that feeds your repairs and your Gate 1 log. At M18, every AI-assisted
+  step gets its own ledger row with its verification.
 
 ## Limitations & Failure Modes
 
@@ -139,12 +154,16 @@ claim-to-output link requires judging the science, which is your reasoned call.
    result.
 4. **Required for M17:** carry the gap list and claim trace into your ledger, with
    your repairs and your run results. UI-only satisfies this; the API is optional.
+5. **Optional at M18:** if you use this role on the colleague's package, log each
+   AI-assisted step with how you verified it. The verdict in your reproduction
+   report rests on your own run.
 
 ## Instructor Use
 
-M17 tests whether a student's package survives someone else's hands. The
-ledger's gap list plus the student's *actual run records* (the solo cold run, the
-colleague's cold-run report, the Gate 1 log, the second clean run) separate a
-real reproduction from a desk review. A "reproduces" with no run behind it, or an
+M17 tests whether a student's package is ready for someone else's hands; M18
+tests whether it survives them (D93). The ledger's gap list plus the student's
+*actual run records* (at M17 the solo cold run, the Gate 1 log and the second
+clean run; at M18 the colleague's reproduction report) separate a real
+reproduction from a desk review. A "reproduces" with no run behind it, or an
 author rerun presented as independent reproduction, is the defect the M17
 rubric's hard caps and honest-label row target.

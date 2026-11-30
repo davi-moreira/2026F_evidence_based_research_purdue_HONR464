@@ -82,11 +82,13 @@ def main() -> int:
     nb_of_unit = {}
     for r in rows:
         m = re.match(r"\s*(M\d+)", r["milestone_developed"])
-        if m:
+        if m and m.group(1) in cw:
             weeks.setdefault(m.group(1), []).append(r)
             continue
         # D54: Week 16 teaches Studio 12 with no milestone. Such meetings are
         # still reading-checked, keyed by the notebook their unit names.
+        # D93: the same holds for a course-only milestone with no crosswalk row
+        # (M18, developed in Week 16): its meetings read Week 16's lessons.
         nb = re.search(r"\bnb(\d{2})\b", r["other_material"])
         if not nb:
             errors.append(f"meeting {r['meeting']}: no milestone id in "

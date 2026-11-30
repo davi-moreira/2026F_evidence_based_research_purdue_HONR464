@@ -72,8 +72,9 @@ MILESTONE_TITLE = {
     14: "LinkedIn invitation",
     15: "Expo presentation confirmation",
     16: "Conference reflection: the audience and the plan for the research",
-    17: "Reproducible package and the peer cold run (the final milestone)",
-}   # D91 rebuilt the conference block (M11-M17); D55 moved every Friday deadline to the Sunday after it.
+    17: "Reproducible package and your own cold run",
+    18: "Peer reproduction: rerun a colleague's results (the final milestone)",
+}   # D91 rebuilt the conference block (M11-M17); D93 split M17 and added M18; D55 moved every Friday deadline to the Sunday after it.
 
 
 # ── docx helpers (same techniques as QM474's generator) ─────────────────────
@@ -356,15 +357,15 @@ def main():
     style_run(p.add_run("Final Project Milestones"), 13, bold=True)
     p = tune(doc.add_paragraph(), 0, 6)
     style_run(p.add_run(
-        "The seventeen milestones are the Milestone Deliverables item of the "
+        "The eighteen milestones are the Milestone Deliverables item of the "
         "Final Project. A milestone is worked at its Friday studio and due "
         "that Sunday at 11:59 PM, except in the conference block, whose "
         "deadlines follow the Expo: M11, the final poster, is the print file, "
         "due Sun Nov 8, nine days before the conference and shared with QM "
         "47400's print run, and terminal: no revision window. M12 to M16 are "
-        "due at 11:59 PM on the dates below. The last Friday of the semester, Dec 11, is the "
-        "course-closing reflection session, collected under participation "
-        "rather than as a milestone."), 9, color=GREY)
+        "due at 11:59 PM on the dates below. M18, the peer reproduction, is due "
+        "at 11:59 PM on the last Friday of the semester, Dec 11, whose class is "
+        "the course-closing reflection session, collected under participation."), 9, color=GREY)
 
     m_tbl = doc.add_table(rows=1, cols=3)
     m_tbl.style = "Table Grid"

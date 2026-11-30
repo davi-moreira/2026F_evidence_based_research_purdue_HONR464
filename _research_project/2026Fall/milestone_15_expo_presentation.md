@@ -21,9 +21,9 @@ rating: group members rate every teammate; an individual-project researcher
 is rated by two instructor-assigned project peers; nobody rates themselves. See
 [Final Project — Grading and Project Modes](final_project_grading_and_project_modes.md).
 It runs through milestones
-**M1–M17**, peaks publicly at the **Purdue Fall Undergraduate Research Expo
+**M1–M18**, peaks publicly at the **Purdue Fall Undergraduate Research Expo
 poster session (Tuesday, November 17 — required)**, and closes with the
-reproducible package and cold run in December. Milestone weights live in
+reproducible package and a colleague's reproduction of it in December. Milestone weights live in
 [Final Project — Grading and Project Modes](final_project_grading_and_project_modes.md); instructions and
 rubrics live one page per milestone, like this one.
 
@@ -78,7 +78,7 @@ Every student submits their own photo, including members of an approved group.
 
 ## How It Is Graded
 
-**M15 milestone score (completion).** One of the seventeen scores averaged inside
+**M15 milestone score (completion).** One of the eighteen scores averaged inside
 **Milestone Deliverables**:
 
 | Outcome | Score |

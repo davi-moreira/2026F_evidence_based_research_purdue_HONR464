@@ -41,6 +41,11 @@
 # place); the practice presentations move from Fri Nov 13 to Mon Nov 16; Fri
 # Nov 13 becomes a studio work session on M12, M13 and M14; M12 and M13 move to
 # Sun Nov 15, 11:59 PM, the same deadline as M14.
+# v6.2 (2026-11-30, D93): M17 is split. M17 keeps the reproducible package, your
+# own cold run, the two blocking gates and the second clean run (Sun Dec 6); the
+# Week-15 Wednesday package exchange is withdrawn. New M18 (Fri Dec 11): the
+# instructor assigns each student a colleague's submitted M17 package to
+# reproduce cold, AI help optional. The chain is M1-M18; weights unchanged.
 # v5 (2026-08-22, D50): THE CONFERENCE BLOCK — Studios 1-10 on Weeks 1-10,
 # Weeks 11-14 are the conference block (poster production, peer review, the
 # lock, presentation prep, the Expo, async reflection), and Studios 11-12 run
@@ -295,7 +300,7 @@ weeks:
   - {week: 14, notebook: "nb14", lectures: 0, topic: "Async reflection: the conference, the audience, and the plan for the research", milestone: "M16"}   # async module; M16 spans Fri Nov 20 (Week 13) and Mon Nov 23
   # Weeks 15-16: the post-conference studios, standard MW-lessons/Friday-milestone frame.
   - {week: 15, notebook: "nb15", lectures: 2, topic: "Studio 11 — Reproduce and package", milestone: "M17"}
-  - {week: 16, notebook: "nb16", lectures: 2, topic: "Studio 12 — Release and direct the next cycle", milestone: null}   # D54: no milestone; Friday Dec 11 is the final reflection session
+  - {week: 16, notebook: "nb16", lectures: 2, topic: "Studio 12 — Release and direct the next cycle", milestone: "M18"}   # D93: M18 peer reproduction (D54 had no milestone here); Friday Dec 11 is still the final reflection session
 milestones:
   # M1-M10 present book Milestones 1-10 one-to-one and in order (D50).
   M1:  {title: "Curiosity committed and the research problem",     due: "2026-08-30", kind: "studio"}
@@ -319,9 +324,11 @@ milestones:
   M15: {title: "Expo presentation confirmation",                   due: "2026-11-17", kind: "event",    note: "Tuesday 11:59 PM; photo in front of the poster; completion. The live presentation is scored at the Expo"}
   M16: {title: "Conference reflection: the audience and the plan for the research", due: "2026-11-23", kind: "async", note: "worked in the two asynchronous sessions after the Expo (survey, then the plan); the brief carries no dates"}
   # Week 15: the post-conference studio presents book Milestone 11. Week 16
-  # teaches Studio 12 but carries NO milestone (D54): its Friday is the
-  # ungraded-as-milestone final reflection, scored under participation.
-  M17: {title: "Reproducible package and the peer cold run",       due: "2026-12-06", kind: "studio",   note: "Book Milestone 11; the package, cold run and two blocking gates moved here from the retired M13 lock (D91)"}
+  # teaches Studio 12; D54 gave it no milestone, and D93 (2026-11-30) gives it
+  # M18, the peer reproduction, due the night of its Friday course-closing
+  # reflection session (still scored under participation).
+  M17: {title: "Reproducible package and your own cold run",       due: "2026-12-06", kind: "studio",   note: "Book Milestone 11 (the working-alone route: solo proxy); the package, your own cold run and the two blocking gates moved here from the retired M13 lock (D91). D93 moved the colleague's cold run out to M18"}
+  M18: {title: "Peer reproduction: rerun a colleague's results",   due: "2026-12-11", kind: "peer",     note: "D93 (2026-11-30): the external cold run of Book Milestone 11, made by an instructor-assigned colleague on the submitted M17 package; AI help optional; course-only; no carry-forward record; not revision-eligible; Friday 11:59 PM"}
 
 # Two required mentor meetings with the instructor (D69, 2026-08-27).
 # Calibrated one-to-one against QM 47400's INSTRUCTOR rounds, whose dates these
@@ -557,8 +564,8 @@ final_project_breakdown:
     label: "Milestone Deliverables"
     project_share: 44.00       # D79; was 36.37 under D74 and 30 under D52. Exact — no rounding remainder
     course_share: 33
-    includes: "M1-M17 incremental project submissions, each scored on its 100-point milestone rubric (M14 and M15 on completion)"
-    scoring_rule: "equally weighted mean of the M1-M17 milestone scores (D91)"
+    includes: "M1-M18 incremental project submissions, each scored on its 100-point milestone rubric (M14 and M15 on completion)"
+    scoring_rule: "equally weighted mean of the M1-M18 milestone scores (D91, D93)"
   peer_evaluation:
     label: "Peer Evaluation"
     project_share: 16.00       # D79; was 18.18 under D74 and 20 under D52
@@ -617,7 +624,7 @@ genai_studio:
   not_available: [autonomous_agents, native_orchestration]
   student_touchpoints: {M5: "Causal Identification Skeptic", M7: "Prediction & Leakage Auditor",
                         M8: "Robustness & Sensitivity Reviewer", M11: "Poster Critic",
-                        M17: "Reproducibility Auditor"}
+                        M17: "Reproducibility Auditor", M18: "Reproducibility Auditor (optional)"}
                         # D50 renumbering: the five touchpoints keep their pedagogical
                         # positions. The Poster Critic moved from the lock to the poster
                         # FIRST DRAFT (M11), where criticism can still change the poster.

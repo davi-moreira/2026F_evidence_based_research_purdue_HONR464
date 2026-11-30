@@ -1,4 +1,4 @@
-# PROJECT MILESTONES — HONR 46400 Fall 2026 (v4: M1–M17, D91)
+# PROJECT MILESTONES — HONR 46400 Fall 2026 (v5: M1–M18, D93)
 
 Four students, **individual projects by default** (one group of two may
 be approved by the instructor before shared work begins), one semester-long
@@ -21,7 +21,9 @@ that Studio's milestone**. Studios 1–12 fall on Weeks 1–12, so course milest
 **M(n) presents book Milestone (n)** for n = 1..10 (D50), the conference block
 (M11–M16) revisits and practises Book Milestone 10, and **M17 presents Book
 Milestone 11** on Week 15. **Week 16
-teaches Studio 12 but carries no milestone (D54)**: its Friday, Dec 11, is the
+teaches Studio 12, whose Book Milestone 12 the course does not collect (D54)**;
+D93 (2026-11-30) put **M18**, the peer reproduction of a colleague's M17
+package, in that week, due Fri Dec 11. That Friday's class is still the
 course-closing reflection session, collected as a light participation
 deliverable rather than a graded milestone. Each course
 milestone presents a **book Milestone version** (EDR|AI's Milestones 1–12, D40): the bridge is the
@@ -42,8 +44,8 @@ lectures (project-transfer moments) and the studio sprint, red-teamed by peers
 + an assigned GenAI Studio reviewer role where designated (M5, M8, M9, M11, M17),
 and **submitted by the Sunday after that studio, 11:59 PM** (D54). Kickoff
 exceptions: M1 (assigned in class on day 1) and the conference block M11–M16
-(D91), whose deadlines follow the Expo; M17's packages are exchanged in the
-Week-15 Wednesday class.
+(D91), whose deadlines follow the Expo; and M18 (D93), assigned on the Week-16
+Monday and due that Friday, Dec 11, 11:59 PM.
 
 Since **D74** the Mon/Wed development moments also include the **ten-minute lab
 meeting** that opens each lecture from Week 2, and since **D75** that meeting is
@@ -69,7 +71,7 @@ a future edition. **No milestone, due date, rubric or weight changed with it** �
 the chain below is exactly as D55, D66 and D74 left it.
 
 Meeting numbers `M2…M43` below are MEETINGS (calendar backbone); milestone IDs
-are `M1…M17`.
+are `M1…M18`.
 
 ## The chain
 
@@ -91,7 +93,8 @@ are `M1…M17`.
 | M14 | LinkedIn invitation | M34 | the invitation kickoff + studio work time on M12–M14 (M34; D92) | Sun Nov 15, 11:59 PM | 10 — the public invitation |
 | M15 | Expo presentation confirmation | M35 | practice presentations at the printed board + the capture plan (M35; D92 replaced the dress rehearsal); the Expo (Tue Nov 17) — photo in front of the poster; the live presentation is scored there | Tue Nov 17, 11:59 PM | 10 (v3, the publicly presented edition) |
 | M16 | Conference reflection: the audience and the plan for the research | M36–M37 | async survey (M36) + async plan (M37) | Mon Nov 23, 11:59 PM | 10 (v4, what the room returned) |
-| M17 | Reproducible package and the peer cold run | M38–M40 | solo cold run (M38) + the in-class package exchange (M39) + the repair block, two blocking gates and second clean run (M40) | Sun Dec 6, 11:59 PM | 11 — Your reproducible package (v1) |
+| M17 | Reproducible package and your own cold run | M38–M40 | solo cold run (M38) + capsule audit and manifest (M39) + the repair block against your own run, two blocking gates and second clean run (M40); D93 withdrew the Wednesday package exchange | Sun Dec 6, 11:59 PM | 11 — Your reproducible package (v1) |
+| M18 | Peer reproduction: rerun a colleague's results | M41–M43 | the instructor assigns each student a colleague's submitted M17 package (M41); the cold rerun, the reproduction table and the threat-ranked stalls across the week, AI help optional (D93) | Fri Dec 11, 11:59 PM | 11 — the external cold run (course-only instructions) |
 
 ## The mentor-meeting cycle (D69)
 
@@ -100,7 +103,7 @@ record** named on every student's Expo application. Calibrated one-to-one
 against QM 47400's INSTRUCTOR rounds; HONR 46400 has no TA, so that course's TA
 leg is dropped and only the instructor legs remain. Each round is requested in
 one milestone and confirmed in a later one, and both are collected inside those
-milestones (no new milestone ID — the chain is M1–M17).
+milestones (no new milestone ID — the chain is M1–M18).
 
 | Round | Meeting window | Requested at | Confirmed at | QM 47400 counterparts |
 |---|---|---|---|---|
@@ -126,8 +129,9 @@ analysis notebook (M7), robustness + diagnostic record (M8), claim–evidence
 table + bounded research note (M9), venue contract + publication-ready
 artifact (M10), the final poster (M11), the presentation plan (M12), the
 conference reflection and the plan for the research (M16), and the repaired
-reproducible package with its cold-run and gate records (M17), which closes the
-dossier. The **AI Research Ledger** accumulates across all seventeen. D54 retired the release audit, the
+reproducible package with its cold-run and gate records (M17), and the
+reproduction report on a colleague's package (M18), which closes the dossier. The
+**AI Research Ledger** accumulates across all eighteen. D54 retired the release audit, the
 final research chapter, and the AI-management portfolio: they are no longer
 dossier components and appear nowhere in student-facing material.
 
@@ -138,22 +142,28 @@ dossier components and appear nowhere in student-facing material.
   the M11 final poster's poster-rubric score + `30%` live delivery, scored at the
   Expo with the rubric in the M15 brief). M15 records proof of presentation (the
   photo, graded on completion); the live score is not the M15 milestone score.
-- M17's package exchange is anonymized: each student receives a peer's
-  reproducibility package with identifying headers stripped by the instructor.
+- M18's assignment (D93): after the M17 deadline the instructor gives each
+  student a colleague's submitted package, in a rotation so nobody reproduces
+  their own or, where the roster allows, the person reproducing them. Each
+  package's permission determination is checked before it travels. The report
+  goes to the author as feedback and does not set the author's M17 grade.
 - Revision policy: all milestones are revisable within 7 days of feedback for up
   to half the lost points EXCEPT M11 (terminal, the print file) and the
-  completion-graded M14 and M15 (D91). M17 (Sun Dec 6) is the last milestone, so
-  its window closes at the end of the term. The policy is restated in each
+  completion-graded M14 and M15 (D91), and M18 (D93), which closes the term. M17
+  (Sun Dec 6) stays revisable, so its window closes at the end of the term. The policy is restated in each
   revisable brief's **Revision:** line; M12, M13 and M16 now carry one.
 - Carry-forward record (D80/D82): applies from M4 on except the conference block
   M12–M16 (D91), whose one-to-three-day cadence makes the 48-hour rule unmeetable;
-  numbered requests issued in those weeks are answered at M17.
+  numbered requests issued in those weeks are answered at M17. M18 (D93) carries
+  no record either: it is work on a colleague's package, not the next step on
+  one's own.
 - Hard external anchors: URC abstract draft in M6 (Sun Oct 4) and the final
   abstract + Expo application in M7 (Tue Oct 13), D84 (Expo deadline Wed Oct 14, 11:59 PM, via OURConnect; D85); poster print submission Sun Nov 8, 11:59 PM; Expo Tue Nov 17.
 - Fri Dec 11, the last class, is the course-closing **reflection session**
   (D54). It collects a light reflection deliverable scored under
-  **participation**, not as a milestone, and it is not part of the M-mean.
-- How these seventeen scores become a grade — the five Final Project components,
+  **participation**, not as a milestone, and it is not part of the M-mean. M18 is
+  due the same night (D93).
+- How these eighteen scores become a grade — the five Final Project components,
   their shares, and how each works in either project mode:
   `_research_project/2026Fall/final_project_grading_and_project_modes.md`
   (student-facing) and `planning/ASSESSMENT_ARCHITECTURE.md` (design).

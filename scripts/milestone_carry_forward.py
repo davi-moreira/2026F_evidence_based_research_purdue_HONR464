@@ -49,7 +49,10 @@ ROW_POINTS = 10
 #: review can reach a student 48 hours before the next deadline, and M14/M15 are
 #: graded on completion. These milestones carry no record; numbered requests
 #: issued in those weeks are answered at M17.
-EXEMPT = frozenset({12, 13, 14, 15, 16})
+#: D93 (2026-11-30): M18, the peer reproduction, is exempt too. It collects work
+#: on a colleague's package, not the next step of the student's own, and the M17
+#: review cannot reach a student 48 hours before the Friday it is due.
+EXEMPT = frozenset({12, 13, 14, 15, 16, 18})
 
 
 def applies(num: int | str) -> bool:

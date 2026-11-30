@@ -102,7 +102,7 @@ the instructor.
 | **20** | 33 | Wed Nov 11 | nb12 · Sun Nov 15, 2026 | 12 | Conference block: presentation preparation | Questions you can predict, and the answer that concedes the smaller true claim | Wednesday · applied AI laboratory |
 | **21** | 35 | Mon Nov 16 | nb13 · Sun Nov 22, 2026 | 13 | Conference block: the public test (practice presentations and the Expo) | Practice presentations at the printed poster: your M12 pitches, your classmates' M13 questions, and the capture line for tomorrow | Monday · guided investigation |
 | **22** | 38 | Mon Nov 30 | nb15 · Sun Dec 6, 2026 | 15 | Studio 11: Reproduce and package | The cold run: does your number come back without you in the room? | Monday · guided investigation |
-| **23** | 39 | Wed Dec 2 | nb15 · Sun Dec 6, 2026 | 15 | Studio 11: Reproduce and package | Package it for a stranger — then hand it to one: the capsule, its five sins, and the live cold run | Wednesday · applied AI laboratory |
+| **23** | 39 | Wed Dec 2 | nb15 · Sun Dec 6, 2026 | 15 | Studio 11: Reproduce and package | Package it for a stranger: the capsule, its five sins, and the live cold run | Wednesday · applied AI laboratory |
 | **24** | 41 | Mon Dec 7 | nb16 · Fri Dec 11, 2026 | 16 | Studio 12: Special topic: agentic AI, release, and the next cycle | Direct the closing review: wire the reviewer roles, then price their agreement | Monday · guided investigation |
 | **25** | 42 | Wed Dec 9 | nb16 · Fri Dec 11, 2026 | 16 | Studio 12: Special topic: agentic AI, release, and the next cycle | Audit the release before you release: the stale-run test and the seven-row audit | Wednesday · applied AI laboratory |
 
@@ -200,7 +200,7 @@ Kept in full, and re-owned. This section is the one part of the page D75 did not
 
 > Research puzzle: the package's write-up claims "canvassing raised turnout by 4 points, a clear effect" and today's clean rerun prints 3.41. Three answers committed in writing — did it reproduce, is 3.41-reported-as-4 a quibble or a finding, and name one thing the green run proved and one thing it did not.
 
-**Slot 23** · Wed Dec 2 · Package it for a stranger — then hand it to one: the capsule, its five sins, and the live cold run
+**Slot 23** · Wed Dec 2 · Package it for a stranger: the capsule, its five sins, and the live cold run
 
 > Challenge: the colleague capsule's cold-run record reads "Reran the notebook from a fresh runtime on the same machine; all numbers matched. Independent reproduction confirmed." Commit supported / unsupported / uncertain in writing, and name one element of the capsule you expect is genuinely strong.
 

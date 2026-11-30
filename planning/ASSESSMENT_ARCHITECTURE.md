@@ -2,9 +2,10 @@
 
 Authoritative reconciliation of the v2 grading system for `syllabus.qmd`.
 Philosophy: **no conventional midterm or final exam.** The course assesses one
-semester-long research project carried through seventeen milestones (M1–M17,
-D91), presented at the Purdue Fall Undergraduate Research Expo, and closed with a
-reproducible package and a written reflection with a plan for the research. Individual work is
+semester-long research project carried through eighteen milestones (M1–M18,
+D91, D93), presented at the Purdue Fall Undergraduate Research Expo, and closed with a
+reproducible package, a peer reproduction of a colleague's package, and a written
+reflection with a plan for the research. Individual work is
 the default; students may complete a group project with instructor approval.
 Grading rewards correctness, transparency, reproducibility, question-design
 (compass) alignment, and responsible interpretation — **never coding elegance**
@@ -132,7 +133,7 @@ in `course_config.yaml final_project_breakdown:` as the machine record:
 
 | Final Project component | Share of the final grade (student-facing) | Course points | Exact project share (machine record) | HONR grading home |
 |---|---:|---:|---:|---|
-| **Milestone Deliverables** | 33% | 33 | 44.00% | Equal-weight mean of M1–M17's seventeen 0–100 milestone scores (D91; M14 and M15 graded on completion) |
+| **Milestone Deliverables** | 33% | 33 | 44.00% | Equal-weight mean of M1–M18's eighteen 0–100 milestone scores (D91, D93; M14 and M15 graded on completion) |
 | **Peer Evaluation** | 12% | 12 | 16.00% | Confidential per-student evaluation by every teammate (group project) or two assigned project peers (individual project) |
 | **Peer Review** | 6% | 6 | 8.00% | M13 Final Project Peer Review rubric (D91); each student completes the required reviews |
 | **Poster Presentation at the Purdue Undergraduate Research Conference** | 12% | 12 | 16.00% | `0.70 ×` the poster-rubric score of the M11 final poster (D90) + `0.30 ×` each student's M15 live-presentation score |
@@ -206,7 +207,7 @@ governs the operational detail.
 | Machinery removed from `syllabus.qmd` | Authoritative home now |
 |---|---|
 | The five-row component table with both columns — share of the Final Project and share of the course (D74: 20 / 10 / 5 / 10 / 10 course points, from 15 / 10 / 5 / 10 / 10) | `_research_project/2026Fall/final_project_grading_and_project_modes.md`; `brightspace/gradebook_spec.md` |
-| Per-component scoring rules: Milestone Deliverables = equal-weight mean of the seventeen M1–M17 scores (D91); Poster item = `0.70 ×` M11 final-poster score (poster rubric, D90) + `0.30 ×` the live presentation scored at the Expo (rubric in the M15 brief); Instructor/TA = the instructor's evaluation of the M11 final poster, the print file (D91) | the same two files, plus the "Deterministic Final Project scoring rules" table below |
+| Per-component scoring rules: Milestone Deliverables = equal-weight mean of the eighteen M1–M18 scores (D91, D93); Poster item = `0.70 ×` M11 final-poster score (poster rubric, D90) + `0.30 ×` the live presentation scored at the Expo (rubric in the M15 brief); Instructor/TA = the instructor's evaluation of the M11 final poster, the print file (D91) | the same two files, plus the "Deterministic Final Project scoring rules" table below |
 | "How the same five components work in both project modes" (shared vs individual rows) | `_research_project/2026Fall/final_project_grading_and_project_modes.md` |
 | "Peer Evaluation is not Peer Review", including `received_rating_score = min(100, 100 × mean received rating / 3)`, `item = 0.80 × received_rating_score +` submission points, the rule that a missing rating never costs its recipient, and the neutral 80 after failed follow-up | `_research_project/2026Fall/final_project_grading_and_project_modes.md`; `project/final_dossier/peer_evaluation_instrument.md` |
 | The group-approval conditions: at most one group of two at n=4, at least three active projects remaining, and a feasible Peer Evaluation plan | `_research_project/2026Fall/final_project_grading_and_project_modes.md`; `course_config.yaml course.project_mode:` |
@@ -228,7 +229,7 @@ student can review at least two other live projects and permit a Peer Evaluation
 plan in which each individual researcher has two observers and every student
 has a nonempty submission set.
 
-- **Milestone Deliverables.** An individual researcher receives their own M1–M17
+- **Milestone Deliverables.** An individual researcher receives their own M1–M18
   scores. An approved group submits one shared artifact naming every member.
   Shared rubric rows receive a common score; requirements marked individual,
   including each member's AI Research Ledger evidence, are scored per member,
@@ -300,7 +301,7 @@ the score itself is produced:
 
 | Final Project item | Scoring rule |
 |---|---|
-| Milestone Deliverables | `mean(M1, M2, …, M17)`; all seventeen scores are equally weighted (D91) |
+| Milestone Deliverables | `mean(M1, M2, …, M18)`; all eighteen scores are equally weighted (D91, D93) |
 | Peer Evaluation | `0.80 × min(100, 100 × mean received rating / 3) + submission points`, where complete required evaluations with usable comments earn 20 submission points and non-submission earns 0; documented instructor moderation may correct strategic ratings |
 | Peer Review | M13 **Final Project Peer Review rubric** (100 points; D91) |
 | Poster Presentation at the Purdue Undergraduate Research Conference | `0.70 ×` **poster rubric** on the M11 final poster (D90) + `0.30 ×` the **live Expo presentation rubric** (in the M15 brief) |
@@ -491,9 +492,9 @@ category is never permission to delete a quiz file or a quiz script.
 
 ## Why these weights
 
-- **There is one project, not a project plus a milestone category.** The 16-step
-  development chain (M1–M16) is the Milestone Deliverables component of the single
-  75% Final Project.
+- **There is one project, not a project plus a milestone category.** The 18-step
+  development chain (M1–M18; D91, D93) is the Milestone Deliverables component of
+  the single 75% Final Project.
 - **The five QM474 items remain visible and functional.** HONR does not rename
   Peer Evaluation into a portfolio or rename Instructor/TA Evaluation into a
   defense; those artifacts are evidence used inside the named items.
@@ -568,7 +569,7 @@ revision rule; M11 is terminal. At M11 the adjustment touches only the process
 score (never the poster-rubric score or Instructor/TA Evaluation). **D91 exempts
 the conference block M12–M16** from the record: their one-to-three-day cadence
 makes the 48-hour rule unmeetable, so requests issued in those weeks are answered
-at M17. A request counts only if its numbered wording reached the
+at M17. **D93 also exempts M18**, the peer reproduction that closes the term. A request counts only if its numbered wording reached the
 student at least 48 hours before the deadline. M1 has no record; the 2026 Fall
 M1–M3 scores carry no deduction. No weight, component, rubric row, hard cap, or
 the AI Research Ledger rule changes. Full ruling: `_project_docs/DECISIONS.md`
@@ -588,7 +589,7 @@ rows rescaled proportionally to 90, and opens with a *What this rubric scores*
 map of the book milestone's own checks onto the course rows. The row is scored individually as `10 × eligible steps addressed ÷ eligible steps`; eligible steps come from the plan version sent at least 48 hours before the deadline, a step that is
 also a numbered request is scored once, through the D80 adjustment, and no eligible steps earns the full 10. M1–M3 rubrics
 stay as graded. This amends "no rubric row changes" in D80 above for M4–M11 and
-M17 (D91 exempts M12–M16).
+M17 (D91 exempts M12–M16; D93 exempts M18).
 Full ruling: `_project_docs/DECISIONS.md` D82.
 
 ## Rubric DNA — five virtues, one menu
@@ -651,11 +652,12 @@ accept a revised version within **7 days** of feedback for up to half the lost
 points (revising is part of the graded craft). **Terminal artifacts have no
 revision window** — the deadline governs: **M11** final poster, the print file
 (Sun Nov 8, 11:59 PM), and the live **Expo presentation** (Tue Nov 17, confirmed
-at M15). The completion-graded M14 and M15 have no revision window either. Every
+at M15). The completion-graded M14 and M15 have no revision window either, and
+neither does M18, the peer reproduction that closes the term (D93). Every
 other milestone is worked at its Friday studio and due the Sunday after, 11:59 PM
 (D55), except the conference block, whose deadlines follow the Expo (D91): M12,
 M13 and M14 all Sun Nov 15 (D92; D91 had M12 Wed Nov 11 and M13 Thu Nov 12), M15
-Tue Nov 17, M16 Mon Nov 23.
+Tue Nov 17, M16 Mon Nov 23. M18 is due Fri Dec 11, the last class day (D93).
 
 **Revision and lateness do not reach the completion contracts.** Participation,
 IYT Practice and Lecture Notebooks have no revision window and no per-day
@@ -682,8 +684,10 @@ board.
   boundary · sensitivity survival) — a separate instrument, graded at **M10**
   (research audit) and frozen with the package at **M17** (D91; the research-note
   revision left the chain).
-- **Reproduction sign-off** — at **M17**, a classmate's cold-run report says whether
-  the headline number reproduces from the package alone.
+- **Reproduction sign-off** — at **M18** (D93; D91 had it inside M17), a classmate
+  reruns the author's submitted M17 package cold and reports, number by number,
+  whether every poster number and its uncertainty reproduces from the package
+  alone, with a verdict; the report is forwarded to the author as feedback.
 
 ## The lab meeting — ungraded, and what it replaced (D74, amended D75)
 

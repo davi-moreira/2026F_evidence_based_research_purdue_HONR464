@@ -59,7 +59,8 @@ milestone category and no sixth Final Project component.
 > Nothing else moved: no component was renamed, and no scoring rule inside a
 > component changed.
 > Milestone Deliverables is still the equally weighted mean of your milestone
-> scores (M1–M17 since the conference block was rebuilt on October 26), the
+> scores (M1–M17 since the conference block was rebuilt on October 26, and
+> M1–M18 since M17 was split on November 30), the
 > Poster Presentation is still 70% poster plus 30% live
 > presentation, and Peer Evaluation is still 80 received-rating points plus 20
 > submission points.
@@ -68,7 +69,7 @@ milestone category and no sixth Final Project component.
 
 | Component | Individual project (default) | Approved group project |
 |---|---|---|
-| **Milestone Deliverables** | Your score is the arithmetic mean of your seventeen M1–M17 scores. | Each member's score is the arithmetic mean of that member's own seventeen M1–M17 scores; there is no pooled group mean. The group submits one shared artifact naming every member. Shared rubric rows receive a common score; requirements marked individual, including each member's AI Research Ledger evidence, are scored per member, so milestone scores may differ only on those rows. |
+| **Milestone Deliverables** | Your score is the arithmetic mean of your eighteen M1–M18 scores. | Each member's score is the arithmetic mean of that member's own eighteen M1–M18 scores; there is no pooled group mean. The group submits one shared artifact naming every member. Shared rubric rows receive a common score; requirements marked individual, including each member's AI Research Ledger evidence, are scored per member, so milestone scores may differ only on those rows. |
 | **Peer Evaluation** | Two instructor-assigned project peers who have observed your work in scheduled studios and checks rate you confidentially. You complete every evaluation the instructor assigns; assignments need not be reciprocal. There is no self-rating. | Every member confidentially rates every other teammate and may also be assigned to observe and rate an individual-project researcher. There is no self-rating. The score is per member, so teammates can receive different scores. |
 | **Peer Review** | You independently review every other active project or poster and submit your own feedback and questions for every other poster, scored with the **M13** Final Project Peer Review rubric. | Every member independently reviews every other active project or poster and submits their own criticism without conferring. This is not a teammate rating and is scored per student. |
 | **Poster Presentation at the Purdue Undergraduate Research Conference** | Your **final poster at M11**, graded with the poster rubric, supplies 70% of this component score, and your live presentation at the Expo, scored with the rubric in the **M15** brief, supplies 30%. | The shared **M11** final poster supplies the common 70% poster portion. Every member must present; each member's live presentation supplies their own 30% portion. |
@@ -77,12 +78,12 @@ milestone category and no sixth Final Project component.
 The **Milestone Deliverables** score is
 
 \[
-M = \frac{M1 + M2 + \cdots + M17}{17}.
+M = \frac{M1 + M2 + \cdots + M18}{18}.
 \]
 
 Each `Mn` is the milestone's recorded score after its own rubric, hard caps, late
 rule, and, from **M4** on (except the conference-block milestones **M12–M16**,
-whose requests are answered at **M17**), the **carry-forward adjustment** (D80): the artifact
+whose requests are answered at **M17**, and **M18**, the peer reproduction), the **carry-forward adjustment** (D80): the artifact
 opens with an **Instructor Request Record** answering every numbered `IR-Mn-##`
 request from the previous review, and each unaddressed request deducts 5 points
 from that milestone's score, capped at 20. A request is addressed when it is

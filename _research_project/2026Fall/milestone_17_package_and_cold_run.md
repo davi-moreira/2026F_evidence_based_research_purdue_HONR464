@@ -1,4 +1,4 @@
-# Course milestone M17 — Reproducible Package and the Peer Cold Run
+# Course milestone M17 — Reproducible Package and Your Own Cold Run
 
 <!-- book-milestone-bridge:begin -->
 > **Book Milestone bridge** — course milestone **M17**.
@@ -8,7 +8,7 @@
 <!-- carry-forward-start:begin -->
 > **Start here: what this milestone collects from you.**
 >
-> 1. **Your carry-forward record, at the very top.** Open my review email and your research action plan side by side. Answer every numbered request for this milestone (each has an ID like `IR-M17-01`) and every step your plan sets for this milestone. Next to each one, write **Done** and exactly where I can find it, or **Not adopted**, with your reason and what you chose instead. Several items can point to the same piece of work. Component 9 shows the request table and Component 10 the plan section.
+> 1. **Your carry-forward record, at the very top.** Open my review email and your research action plan side by side. Answer every numbered request for this milestone (each has an ID like `IR-M17-01`) and every step your plan sets for this milestone. Next to each one, write **Done** and exactly where I can find it, or **Not adopted**, with your reason and what you chose instead. Several items can point to the same piece of work. Component 7 shows the request table and Component 8 the plan section.
 > 2. **Then your milestone work and files**, exactly as *What to Submit on Brightspace* and the components below list them.
 >
 > **How this counts.** Your answer to the action plan is worth 10 points of the rubric, scored for you individually. Each numbered request left unanswered costs 5 points, up to 20. Only requests and plan steps I sent you at least 48 hours before the deadline count; anything later moves to the next milestone. A step that is also a numbered request is counted once, as a request. If I sent you no numbered requests, or no plan steps apply, say so in one line. Not sure what applies to you? Write to me before the deadline; that is exactly what I am here for.
@@ -31,9 +31,10 @@ rating: group members rate every teammate; an individual-project researcher
 is rated by two instructor-assigned project peers; nobody rates themselves. See
 [Final Project — Grading and Project Modes](final_project_grading_and_project_modes.md).
 It runs through milestones
-**M1–M17**, peaks publicly at the **Purdue Fall Undergraduate Research Expo
-poster session (Tuesday, November 17 — required)**, and closes here, with the
-reproducible package and the cold run. Every milestone
+**M1–M18**, peaks publicly at the **Purdue Fall Undergraduate Research Expo
+poster session (Tuesday, November 17 — required)**, and closes with the
+reproducible package (this milestone) and a colleague's reproduction of
+results (M18). Every milestone
 follows the same cadence: **Friday-studio kickoff → develop across the week →
 work it at the Friday studio → submit by the deadline on the course platform,
 11:59 PM → revise (where eligible)**. Every milestone also updates your
@@ -45,25 +46,30 @@ instructions and rubrics live one page per milestone, like this one.
 
 This milestone closes the project: it produces the **reproducible package** that
 carries your work past the semester, the bundle another researcher needs to
-obtain your results without you in the room. It is **the last milestone in the
-chain**, and its 100-point score is one of the seventeen averaged inside Final
-Project's **Milestone Deliverables** component. M17 is **revision-eligible** under
-the standing policy.
+obtain your results without you in the room. Its 100-point score is one of the
+eighteen averaged inside Final Project's **Milestone Deliverables** component.
+M17 is **revision-eligible** under the standing policy.
+
+The package you submit here is the package a stranger receives. After the
+deadline, I assign each of you a colleague's submitted M17 package, and in
+**M18** you reproduce their results from their written instructions alone while
+someone else reproduces yours. So submit the package exactly as a person who has
+never met your project would need it.
 
 ---
 
 ## What to Submit on Brightspace
 
 Due: **Sunday, December 6, 11:59 PM.** The week builds it in order: on Monday you
-assemble the package and run it cold yourself; on **Wednesday, in class, you and
-a colleague exchange packages** and each runs the other's from the written
-instructions alone; the Friday studio repairs your package against that run,
-clears the two blocking gates, and makes the second clean run.
+assemble the package and run it cold yourself; on Wednesday, in class, you audit
+a sample capsule against the five package sins and write your own manifest; the
+Friday studio repairs your package against your own cold run, clears the two
+blocking gates, and makes the second clean run.
 
 | # | File | Description |
 |---|---|---|
-| 1 | **`lastname_m17_package.zip`** *or* a shared folder or repository link | Your **repaired reusable package** (Component 1): the seeded notebook, the data or its access recipe, the environment record, the README, the licence and permissions note, the decision log, the dated frozen manifest, and your current claim-to-evidence table, frozen with it. |
-| 2 | **`lastname_m17.pdf`** | Your **package record**, in this order: the **Instructor Request Record** (Component 9); your **action plan's commitments** (Component 10); your own cold-run record (Component 2); the cold-run report you wrote on your colleague's package and your response to the report you received (Components 3 and 4); the two **blocking gate records** (Components 5 and 6); the **second clean-run record** (Component 7); this milestone's **AI Research Ledger** rows (Component 8); and the dossier line (Component 11). |
+| 1 | **`lastname_m17_package.zip`** *or* a shared folder or repository link | Your **repaired reusable package** (Component 1): the seeded notebook, the data or its access recipe, the environment record, the README, the licence and permissions note, the decision log, the dated frozen manifest, and your current claim-to-evidence table, frozen with it. This is the package a colleague reproduces in M18. |
+| 2 | **`lastname_m17.pdf`** | Your **package record**, in this order: the **Instructor Request Record** (Component 7); your **action plan's commitments** (Component 8); your own cold-run record with its repairs (Component 2); the two **blocking gate records** (Components 3 and 4); the **second clean-run record** (Component 5); this milestone's **AI Research Ledger** rows (Component 6); and the dossier line (Component 9). |
 | 3 | **EDR\|AI "It is your turn" — ch. 36, ch. 37** | **Already submitted, not collected again here.** These sections were due on their own reading dates, as IYT Practice submissions; the dated list is on the course page. Confirm each one is complete and carry the work into this milestone and your Research Project Dossier. See "The Book Anchor" below. |
 
 If you submit a folder or repository link, set sharing so the instructor can open
@@ -119,8 +125,8 @@ result has not reproduced, however well the headline number matched.
 > **correct**. No script can see that a seed is fixed on the wrong sample, that a
 > logged reason is a bad reason, or that the analysis answers a different question
 > than the one you declared. Those are failures a person finds reading your work
-> cold, which is why your colleague's run exists, and why an AI-drafted README
-> still needs a human run to validate it.
+> cold, which is why a colleague reruns your package in M18, and why an
+> AI-drafted README still needs a human run to validate it.
 
 ---
 
@@ -159,32 +165,22 @@ that exists only on your laptop, a **missing seed** that moves every run, a
 logged reason, and **stale or unversioned data** a reader cannot reobtain. Name
 the sin you found and fixed.
 
-### 2. Your own cold run, first
+### 2. Your own cold run, and the repairs it orders
 
-Before the exchange, run your package cold yourself: a fresh session, your
-README only, after a real break. Record the environment, the date, every place
-you stalled, and the documentation line you added for each. Label this record
-honestly: **"solo proxy; external cold run pending."** **Author self-reproduction
-is never independent verification**, because you carry the undocumented step in
-your head.
+Run your package cold yourself: a fresh session, your README only, after a real
+break. Record the environment, the date, and every place you stalled. Label this
+record honestly: **"solo proxy; external cold run pending."** **Author
+self-reproduction is never independent verification**, because you carry the
+undocumented step in your head. The external cold run comes in M18, when a
+colleague reruns your submitted package.
 
-### 3. The package exchange: your report on a colleague's package
+Every stall is a work order. For each one, record one of two outcomes:
+**fixed**, naming the change (a documentation line or a code change) and where it
+lives in the package, or **logged**, with the reason it stays as it is. Read
+your own run the way a stranger would: a stall you resolved from memory is still
+a missing line.
 
-On Wednesday, in class, you receive a colleague's package and run it from their
-written instructions alone, while they run yours. Write a **cold-run report** for
-them: whether the headline number and its uncertainty came back, every question
-the run raised, and every instruction that was missing, ranked by how much each
-threatens the result. Attach the report you wrote to your record. It is the
-evidence that the exchange happened in both directions.
-
-### 4. Your response to the report you received
-
-Your colleague's report is your work order. For every item on it, record one of
-two outcomes: **fixed**, naming the change and where it lives in the package, or
-**logged**, with the reason it stays as it is. Nothing on the report is answered
-with silence.
-
-### 5. Gate 1 — the author self-reproduction log (blocking)
+### 3. Gate 1 — the author self-reproduction log (blocking)
 
 A dated log of a fresh-runtime, restart-and-run-all rerun of the repaired package
 in which every number and every bound on your poster came back. Copy each poster
@@ -193,7 +189,7 @@ each pair matched or not matched. Your poster is printed, so a number that does
 not match is not hidden: name it, give its corrected value, and record the
 correction in the README and the claim-to-evidence table.
 
-### 6. Gate 2 — the release preflight (blocking)
+### 4. Gate 2 — the release preflight (blocking)
 
 A short table taken immediately before you freeze the package, with each row
 marked clear, pending, or blocking:
@@ -213,16 +209,17 @@ pass-or-stop check that is not scored and cannot be averaged away by strong work
 elsewhere: a submission without both gate records, or with a row still marked
 blocking, is returned rather than graded.
 
-### 7. The second clean run
+### 5. The second clean run
 
 Any change to the package makes the previous run's record stale: a number, the
 data, the code, the environment record, or one line of the instructions. So after
 your last edit, run the package once more in a fresh environment, following only
 your written instructions. Record the date, the environment, and the result,
-label it as an **author rerun**, and keep your colleague's run beside it as the
-independent evidence.
+and label it as an **author rerun**. It is not independent evidence: that comes
+from the colleague who reproduces your package in M18, so this run is what
+tells them the package was sound when you handed it over.
 
-### 8. AI Research Ledger rows
+### 6. AI Research Ledger rows
 
 Every use of AI in building this package gets a row in your **AI Research
 Ledger** (the eight fixed fields: task delegated · tool used · prompt · output
@@ -236,7 +233,7 @@ can generate documentation; only a cold human run can validate it.
 scores the *Craft, rails & AI Research Ledger* row **0**, and the submission is
 **returned** for completion before it is graded.
 
-### 9. Carry-forward of instructor review requests: the Instructor Request Record
+### 7. Carry-forward of instructor review requests: the Instructor Request Record
 
 <!-- d80-instructor-request-record -->
 Open `lastname_m17.pdf` with an **Instructor Request Record**. Copy every request
@@ -263,7 +260,7 @@ instructor requests were issued for M17.** For an approved group, one record
 travels with the shared artifact and names the member responsible for each
 response; a request I marked individual is scored for that member only.
 
-### 10. Your action plan's commitments for this milestone
+### 8. Your action plan's commitments for this milestone
 
 <!-- action-plan-commitments -->
 You hold a personal **research action plan**, written for your project and
@@ -278,7 +275,7 @@ closing date on or before this milestone, and deliver them here. Where a plan
 commitment and a component above describe the same work, they are one deliverable
 written twice: do it once.
 
-This is the milestone where your action plan's reproducibility steps come due: the package that produces every number on your poster, run cold by you and by a colleague, repaired against their run, and rerun clean after your last change.
+This is the milestone where your action plan's reproducibility steps come due: the package that produces every number on your poster, run cold by you, repaired against that run, and rerun clean after your last change. A colleague's cold run of the submitted package follows in M18.
 
 If a commitment has become wrong, say so in one line, with the reason and what you
 are doing instead. A defended departure is a decision; a silent one is drift. If
@@ -287,7 +284,7 @@ plan gets corrected.
 
 **How it is scored.** This is the rubric's *Carry-forward: your action plan's steps* row (10 points), scored for you individually. The plan that counts is the latest version I sent you at least 48 hours before the deadline, and a step that is also a numbered request is answered once, in your Instructor Request Record.
 
-### 11. Dossier update line
+### 9. Dossier update line
 
 End with one line recording what this milestone finalizes in your **Research
 Project Dossier**: your repaired package with its dated manifest, your cold-run
@@ -305,14 +302,14 @@ pre-submission checklist.
 |---|---|
 | **Package** | Seeded notebook (`SEED = 464`) passing restart-and-run-all; data or its access recipe; environment record; README (asks / found / how to run); licence and permissions note; decision log; dated frozen manifest; claim-to-evidence table frozen with it |
 | **Five sins** | Audited; the one found and fixed named |
-| **Own cold run** | Clean environment, README only, after a real break; stalls and fixes logged; labeled **"solo proxy; external cold run pending"** |
-| **Exchange** | The cold-run report you wrote on your colleague's package attached; every item on the report you received fixed or logged with its reason |
+| **Own cold run** | Clean environment, README only, after a real break; labeled **"solo proxy; external cold run pending"** |
+| **Repairs** | Every stall from your cold run fixed (change named and located) or logged with its reason |
 | **Gate 1 — author self-reproduction log** | Dated fresh-runtime rerun; every poster number and bound marked matched or not; any mismatch named, corrected, and recorded; blocking |
 | **Gate 2 — release preflight** | Permissions, disclosure, reproducibility, claim boundary, each clear / pending / blocking; blocking |
 | **Second clean run** | Dated after your last change; the headline number and its uncertainty reproduce; labeled as an author rerun |
 | **AI Research Ledger** | One row per AI-assisted step; every verification method named and non-vague |
 | **Dossier line** | Package, cold-run records, gate records, and second clean run located by file or section |
-| **Studio work** | Package exchanged in Wednesday's class; repairs, gates, and the second clean run worked at the Friday studio |
+| **Studio work** | Five-sin capsule audit and your manifest in Wednesday's class; repairs, gates, and the second clean run worked at the Friday studio |
 | **Filenames** | `lastname_m17_package.zip` (or a shared link) and `lastname_m17.pdf` |
 | **Location** | Brightspace → Assignments → M17 |
 | **Instructor Request Record** | Opens `lastname_m17.pdf`; every `IR-M17-##` request copied and marked **Done** with an exact location or **Not adopted** with a specific scientific reason and the choice made instead; if none were issued, the record says so |
@@ -327,7 +324,7 @@ pre-submission checklist.
 | Criterion | Exemplary | Proficient | Developing | Beginning |
 |---|---|---|---|---|
 | **The package** (20) | Every part present and usable by a stranger: README, seeded notebook, data or recipe, environment, licence and permissions, decision log, dated manifest, frozen claim table; the five sins audited with the found-and-fixed one named; complete and unmistakably about your project (18–20) | Complete; one part thin (14–17) | A part missing, or a README a stranger could not follow (8–13) | No usable package (0–7) |
-| **Cold runs and the exchange** (20) | Your own cold run logged and honestly labeled; the report you wrote for your colleague is specific and threat-ranked; every item on the report you received is fixed or logged with its reason (18–20) | Complete; one report item answered thinly (14–17) | The exchange documented in one direction only, or items left unanswered (8–13) | No cold-run record or no exchange (0–7) |
+| **Your cold run and its repairs** (20) | Your own cold run made in a clean environment from the README alone, logged and honestly labeled; every stall fixed, with the change named and located, or logged with its reason (18–20) | Complete; one stall answered thinly (14–17) | The run logged but stalls left without a fix or a reason, or the run was not made cold (8–13) | No cold-run record (0–7) |
 | **Verification and reproduction** (25) | The headline number and its uncertainty rerun clean after your last change; Gate 1 matches every poster number and bound or names and corrects each mismatch; every verification method named; every judgment defended in your own reasoning, not a tool's (23–25) | Reproduces; one part thin (19–22) | The clean-run record predates a change to the package, or restart-and-run-all needs manual fixes (11–18) | The headline number does not rerun from the package (0–10) |
 | **Release preflight and honest labels** (10) | Every preflight row dispositioned; the AI disclosure drafted from the full ledger; no author rerun presented as independent reproduction (9–10) | Complete; one row loosely argued (7–8) | A pending row left without its repair (4–6) | A proxy run sold as independent reproduction (0–3) |
 | **Craft, rails & AI Research Ledger** (15) | On-format, on-time; the four rails carried; complete ledger; dossier line present; a dated, numbered version with a reason a reader could use (14–15) | Minor format lapses; ledger complete (11–13) | Missing pieces (6–10) | Missing AI Research Ledger (scored 0, submission returned) (0–5) |
@@ -385,7 +382,7 @@ days** of feedback recovers up to half the lost points.
    fatal to a stranger, which is exactly why the run has to be cold.
 2. **The proxy sold as the real thing.** Rerunning your own package after lunch
    and writing "reproduced independently." Keep the label honest: solo proxy,
-   external cold run pending, until your colleague's run exists.
+   external cold run pending, until your colleague's run exists in M18.
 3. **The stale run.** "It ran on Wednesday" offered for a package you edited on
    Friday. Any change makes that record a vouch for a package that no longer
    exists. Run it clean once more after your last edit.
@@ -449,5 +446,6 @@ is to check it against what actually happens.
 ---
 
 *Previous: [M16 — Conference Reflection](milestone_16_conference_reflection.md) —
-your plan for the research after the Expo · This is the last milestone in the
-chain.*
+your plan for the research after the Expo · Next: [M18 — Peer Reproduction: Rerun
+a Colleague's Results](milestone_18_peer_reproduction.md) — a colleague's package
+comes to you, and yours goes to a colleague.*

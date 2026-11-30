@@ -14,7 +14,9 @@ there is no submission slot for it. Week 16 still TEACHES Studio 12's lessons on
 Monday and Wednesday, so its crosswalk row keeps its `assignments:` with
 `milestone: null` and those three lessons keep their home anchor. (D91, 2026-10-26,
 rebuilt the conference block, so the chain is M1-M17 again and M17 now means the
-Studio 11 package milestone.)
+Studio 11 package milestone. D93, 2026-11-30, split it: M18 is the peer
+reproduction, a course-only milestone with NO crosswalk row, because it presents
+no Book Milestone of its own; see milestone_map().)
 
 So this module reads BOTH files and returns only the live chain. A milestone
 dropped from course_config disappears from the handout PDFs and from the
@@ -54,7 +56,7 @@ SITE_REL = "book/studios"          # site-relative, for links on course pages
 
 
 def live_milestones() -> set[str]:
-    """"M01".."M17": the milestones the course actually runs (D91).
+    """"M01".."M18": the milestones the course actually runs (D91, D93).
 
     Read from course_config.yaml's `milestones:` table, which is where the
     course declares its own chain. Retiring a milestone there retires it
@@ -103,7 +105,24 @@ def milestone_map() -> dict[str, dict]:
             })
         out[f"M{nn}"] = {"num": nn, "brief": brief, "topic": topic,
                          "pages": pages, "books": books}
-    return out
+
+    # D93 (2026-11-30): a live milestone with no crosswalk row. It is allowed
+    # only when its instructions are course-only, because there is no book page
+    # to present: M18, the peer reproduction, runs Book Milestone 11's external
+    # cold run on a colleague's package and is not itself a Book Milestone.
+    adds = additions()
+    for key in sorted(live - set(out), key=lambda k: int(k[1:])):
+        nn = key[1:]
+        if nn not in briefs or not course_only(key, adds):
+            raise SystemExit(f"✗ {key} is live in course_config.yaml but has no "
+                             f"crosswalk row, and is not a course-only milestone "
+                             f"with a brief")
+        h1 = re.search(r"^# (.+)$", briefs[nn].read_text(), re.M)
+        topic = (re.sub(r"^Course milestone M\d+\s*[:—-]\s*", "", h1.group(1).strip())
+                 if h1 else briefs[nn].stem)
+        out[key] = {"num": nn, "brief": briefs[nn], "topic": topic,
+                    "pages": [], "books": []}
+    return dict(sorted(out.items(), key=lambda kv: int(kv[0][1:])))
 
 
 #: A leading YAML front matter block. It has to come off before the H1 search:

@@ -5696,3 +5696,63 @@ and Dec 7 ones carried nothing affected. M13's assignment, date included, is own
 the parallel M13-form session. **Owed by Davi:** replace the course file
 `milestone_12_presentation_planning.pdf` with the regenerated PDF (only its Due line
 changed); the browser could not upload a local file.
+
+## D93 — M17 is split: M17 keeps the package, and a new M18 is the peer reproduction of a colleague's results (2026-11-30)
+
+**Ruling (Davi, 2026-11-30).** Course milestone M17 is split in two.
+
+- **M17 — Reproducible Package and Your Own Cold Run** (due Sun Dec 6, 11:59 PM,
+  unchanged) keeps the requirement to submit the reproducible package, with the
+  student's own cold run ("solo proxy; external cold run pending"), the repairs
+  against that run, the two blocking gates and the second clean run. It is Book
+  Milestone 11 on the book's own working-alone route. The **in-class package
+  exchange on Wed Dec 2 is withdrawn**, together with the colleague's cold-run
+  report and the response to it. Components renumber 1–9; the rubric row *Cold runs
+  and the exchange (20)* becomes *Your cold run and its repairs (20)*; nothing else
+  in the rubric, the gates, the carry-forward record or the revision rule moves.
+- **M18 — Peer Reproduction: Rerun a Colleague's Results** (NEW, due **Fri Dec 11,
+  11:59 PM**, Week 16). After the M17 deadline the instructor assigns each student
+  one colleague's submitted M17 package (Mon Dec 7), in a rotation so nobody
+  reproduces their own or, where the roster allows, the person reproducing them.
+  The student reproduces it cold from the written instructions alone. **AI help is
+  optional**; every AI-assisted step gets a ledger row, and a run without AI gets
+  one row saying so. Deliverable `lastname_m18.pdf`: setup record, a number-by-number
+  reproduction table (every poster number and its uncertainty), stalls and
+  workarounds ranked by threat, a verdict (reproduced / after documented
+  workarounds / partly / not reproduced) with a claim-boundary note, ledger rows,
+  dossier line, and the printed rerun as an appendix. 100-point rubric (25/25/20/15/15).
+  Scored on how well the package was tested, never on whether it reproduces. The
+  report goes to the author as feedback and does not set the author's M17 grade.
+  Course-only instructions; no carry-forward record (exempt like M12–M16); **not
+  revision-eligible** (it closes the term).
+
+**Consequences.**
+- The chain is **M1–M18**; Milestone Deliverables is the equal-weight mean of
+  **eighteen** scores. **No weight changes** anywhere (33 / 12 / 6 / 12 / 12 stand).
+- D54's "Week 16 collects nothing as a milestone" is amended: Week 16 collects M18.
+  Fri Dec 11's class is still the course-closing reflection (participation), and
+  Lessons 38–40 remain IYT-only anchors: the Week 16 crosswalk row keeps
+  `milestone: null`. M18 has **no crosswalk row**, because it presents no Book
+  Milestone of its own; `scripts/milestone_map.py` now admits a live milestone
+  without a row only when it is course-only and has a brief.
+- `course_config.yaml`: M17 retitled, M18 added (`kind: peer`), Week 16 `milestone:
+  M18`, Final Project includes/scoring rule M1–M18, Reproducibility Auditor optional
+  at M18. `milestone_carry_forward.EXEMPT` gains 18. `validate_milestones.py`:
+  N = 18, anchor M18 = Dec 11. `validate_book_architecture.py` skips rows with no
+  milestone in the schedule check (it had passed only because Week 16 printed
+  "None — …"). Schedule/docx/Brightspace-kit generators say eighteen.
+- Briefs: M17 rewritten; M18 new; M13–M16 say eighteen / M1–M18. PDFs M17 and M18
+  regenerated (M18's from its course-only additions entry, rubric band by band).
+- `scripts/schedule_data/part4.py`: meetings 38–43 rewritten (no Wednesday exchange;
+  Friday repairs against the student's own run; M18 developed Mon/Wed, due Fri).
+  nb15 and nb16 rebuilt from their sources. Planning docs, GenAI Studio role docs,
+  reproducibility templates and the For Instructors appendix updated.
+- The ms13 "peer cold run" studio notebook (not linked from any live surface) is
+  left as it is.
+
+**Outside the repository (Brightspace, 2026-11-30).** The M17 assignment's
+instructions and attached PDF replaced; an M18 assignment created (due Fri Dec 11,
+11:59 PM) with the generated instructions and PDF; the Week 15/16 content updated.
+**Check before Mon Dec 7:** each package's permission determination before it
+travels (an IRB-governed dataset may not be shareable with a classmate, and then the
+reproducer runs what the access recipe and code allow).

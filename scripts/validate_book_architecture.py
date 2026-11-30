@@ -570,6 +570,10 @@ def check_schedule(cw) -> list[str]:
             p.append(f"schedule: {r['nb']} (row {r['milestone']}) never appears "
                      f"in other_material")
         mnum = r["milestone"]
+        # D54 rows carry no milestone. Until D93 this check passed for them only
+        # because the schedule happened to print "None — ..." on Week 16.
+        if not mnum:
+            continue
         if not re.search(rf"\b{mnum}\b", milestones):
             p.append(f"schedule: {mnum} never appears in milestone_developed")
     return p

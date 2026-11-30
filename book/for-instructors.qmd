@@ -90,13 +90,15 @@ works.
 Two things share the word "milestone", and they are different instruments.
 The **book's Milestone chapters** (1–12) close each studio: the reader
 concludes one by producing the studio's versioned artifact, and the book's
-own rubric sits on that chapter. The **course milestones** below (M1–M17)
+own rubric sits on that chapter. The **course milestones** below (M1–M18)
 are the graded deliverables of the companion course. They are
 aligned but not identical; when this page says "milestone" unqualified, it
 means the course's.
 
-The project runs through seventeen milestones, **M1–M17**, from a first
-curiosity map to a reproducible package a stranger can rerun. Weeks 11 to 14
+The project runs through eighteen milestones, **M1–M18**, from a first
+curiosity map to a reproducible package a stranger can rerun. In the last one,
+each student is that stranger: they rerun a colleague's package cold, from its
+written instructions alone, and report what came back. Weeks 11 to 14
 are the conference block: the final poster that goes to print, the
 presentation plan, a peer review of every other poster, the invitation, the
 conference presentation, and a reflection on the audience with a plan for the

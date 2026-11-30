@@ -2,7 +2,8 @@
 
 *GenAI Studio custom model: **HONR464 — AI Research Team Orchestrator**. Capability
 **level 4** (sequential multi-role workflow — a planning aid). Supports Week 16
-(Studio 12), which carries no milestone (D54).*
+(Studio 12). The week's one milestone, M18 (the peer reproduction, D93), names the
+Reproducibility Auditor, not this role, as its optional AI help.*
 
 ## ⚠️ Read this first: what this role is and is not
 
@@ -88,7 +89,7 @@ Rules that never change:
 
 Attach `course-policies` (the never-delegate list, the ledger, the six-level
 taxonomy) and `milestone-briefs` (M17, the reproducible package that Week 16's
-closing review reads). It does
+closing review reads, and M18, the peer reproduction due at the end of Week 16). It does
 **not** need each role's knowledge base; it plans across roles, it does not perform
 their reviews.
 
@@ -150,8 +151,10 @@ or you already have what you need.
 
 ## Instructor Use
 
-Week 16 carries no milestone (D54; D91 reuses the number M17 for the Studio 11
-package), so nothing here is graded. What the closing review shows is whether the
+Week 16's closing review is not graded (D54; D91 reuses the number M17 for the
+Studio 11 package). The week's one milestone is M18, the peer reproduction of a
+colleague's package (D93), where AI help is optional and the named role is the
+Reproducibility Auditor, so nothing here is graded. What the closing review shows is whether the
 student *supervised* an AI team, not whether they automated one. The ledger's
 step-by-step trace — plan, per-step verification, honored stopping rules, human
 decisions — shows supervision. A workflow where unverified outputs were chained,

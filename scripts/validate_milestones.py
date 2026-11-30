@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""validate_milestones.py — milestone-system consistency gates (v4: M1–M17, D91).
+"""validate_milestones.py — milestone-system consistency gates (v5: M1–M18, D93).
 
 Parses the chain table in planning/PROJECT_MILESTONES.md and checks, against
 planning/MEETING_SCHEDULE.csv and the calendar backbone:
 
-  * all 17 milestones (M1–M17) present, each with development meetings, a
+  * all 18 milestones (M1–M18) present, each with development meetings, a
     presentation moment, and a due date
   * every milestone's development meetings precede (or meet) its due date
   * every milestone ID appears in >= 1 meeting's milestone_developed column
@@ -12,7 +12,8 @@ planning/MEETING_SCHEDULE.csv and the calendar backbone:
     application Oct 13, M11 final poster = the print file Nov 8 (Sunday,
     terminal), M12 presentation planning, M13 peer review and M14 LinkedIn
     invitation all Nov 15 (D92), M15 Expo presentation confirmation Nov 17, M16
-    conference reflection Nov 23, M17 package + cold run Dec 6
+    conference reflection Nov 23, M17 package + your own cold run Dec 6, M18
+    peer reproduction Fri Dec 11 (D93)
   * no two milestones share a due date, except the D92 trio M12/M13/M14
     (all due Sun Nov 15)
 
@@ -32,7 +33,7 @@ SCHEDULE = REPO / "planning" / "MEETING_SCHEDULE.csv"
 BACKBONE = REPO / "planning" / "CALENDAR_BACKBONE.csv"
 
 MONTHS = {"Aug": 8, "Sep": 9, "Oct": 10, "Nov": 11, "Dec": 12}
-N_MILESTONES = 17   # M1–M17 (D91; D54 had closed the chain at M16)
+N_MILESTONES = 18   # M1–M18 (D93 split M17; D91 had M1–M17; D54 had closed the chain at M16)
 
 
 def parse_dates(text: str) -> list[date]:
@@ -74,7 +75,7 @@ def main() -> None:
 
     expected = set(range(1, N_MILESTONES + 1))
     if set(rows) != expected:
-        errs.append(f"chain table has milestones {sorted(rows)}, expected M1–M17")
+        errs.append(f"chain table has milestones {sorted(rows)}, expected M1–M18")
 
     # --- per-milestone checks ---------------------------------------------
     due_dates = {}
@@ -105,7 +106,8 @@ def main() -> None:
         14: [date(2026, 11, 15)],   # LinkedIn invitation (Sunday)
         15: [date(2026, 11, 17)],   # Expo presentation confirmation (Tuesday, the Expo)
         16: [date(2026, 11, 23)],   # conference reflection (the second async session)
-        17: [date(2026, 12, 6)],    # package + cold run (Sunday) — final milestone
+        17: [date(2026, 12, 6)],    # package + your own cold run (Sunday)
+        18: [date(2026, 12, 11)],   # peer reproduction (Friday, last class day; D93) — final milestone
     }
     for mid, want in anchors.items():
         if due_dates.get(mid) != want:
@@ -137,9 +139,9 @@ def main() -> None:
         for e in errs:
             print("  " + e)
         sys.exit(1)
-    print("✓ milestone system consistent — 17 milestones (M1–M17), "
+    print("✓ milestone system consistent — 18 milestones (M1–M18), "
           "dev→present→submit ordering holds, anchors fixed "
-          "(Oct 4, Oct 13, Nov 8, Nov 15 ×3, Nov 17, Nov 23, Dec 6)")
+          "(Oct 4, Oct 13, Nov 8, Nov 15 ×3, Nov 17, Nov 23, Dec 6, Dec 11)")
 
 
 if __name__ == "__main__":

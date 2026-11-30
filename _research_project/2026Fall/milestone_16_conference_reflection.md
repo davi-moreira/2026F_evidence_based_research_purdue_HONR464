@@ -20,9 +20,9 @@ complete work and their own defense. Peer Evaluation remains a true peer
 rating: group members rate every teammate; an individual-project researcher
 is rated by two instructor-assigned project peers; nobody rates themselves. See
 [Final Project — Grading and Project Modes](final_project_grading_and_project_modes.md).
-It runs through milestones **M1–M17**, peaks publicly at the **Purdue Fall
+It runs through milestones **M1–M18**, peaks publicly at the **Purdue Fall
 Undergraduate Research Expo poster session (required)**, and closes with the
-reproducible package and cold run. Every milestone also updates your cumulative
+reproducible package and a colleague's reproduction of it. Every milestone also updates your cumulative
 **Research Project Dossier** and appends at least one row to your **AI Research
 Ledger** — the running record of what you handed to AI and how you checked it.
 Milestone weights live in
@@ -157,7 +157,7 @@ it may never decide which questions mattered or what your evidence licenses.
 
 ## Grading Rubric (100 points)
 
-M16's score is one of the seventeen averaged inside **Milestone Deliverables**.
+M16's score is one of the eighteen averaged inside **Milestone Deliverables**.
 
 | Criterion | Excellent | Proficient | Developing | Inadequate |
 |---|---|---|---|---|
@@ -193,6 +193,6 @@ feedback recovers up to half the lost points.
 ---
 
 *Previous: [M15 — Expo Presentation Confirmation](milestone_15_expo_presentation.md)
-— the public test this reflection reads · Next: [M17 — Reproducible Package and the
-Peer Cold Run](milestone_17_package_and_cold_run.md) — the package another
+— the public test this reflection reads · Next: [M17 — Reproducible Package and Your
+Own Cold Run](milestone_17_package_and_cold_run.md) — the package another
 researcher can rerun without you.*

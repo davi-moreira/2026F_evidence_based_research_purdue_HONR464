@@ -21,9 +21,9 @@ rating: group members rate every teammate; an individual-project researcher
 is rated by two instructor-assigned project peers; nobody rates themselves. See
 [Final Project — Grading and Project Modes](final_project_grading_and_project_modes.md).
 It runs through milestones
-**M1–M17**, peaks publicly at the **Purdue Fall Undergraduate Research Expo
+**M1–M18**, peaks publicly at the **Purdue Fall Undergraduate Research Expo
 poster session (Tuesday, November 17 — required)**, and closes with the
-reproducible package and cold run in December. Every milestone also updates your
+reproducible package and a colleague's reproduction of it in December. Every milestone also updates your
 cumulative **Research Project Dossier** and appends at least one row to your
 **AI Research Ledger** — the running record of what you handed to AI and how you
 checked it. Milestone weights live in
@@ -44,7 +44,7 @@ you prepared here. Bring them to that session, so the practice feels like the
 real thing: a reader who has studied the board and wants to understand it.
 
 This is individual work, even if your own project is a group project. The **M13
-milestone score** is one of the seventeen scores averaged inside **Milestone
+milestone score** is one of the eighteen scores averaged inside **Milestone
 Deliverables**. The separate **Peer Review** component (6% of your course grade)
 scores the quality of your feedback and questions with the rubric below. The same
 score is never entered twice, and neither score evaluates your own poster.

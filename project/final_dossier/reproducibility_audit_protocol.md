@@ -3,15 +3,20 @@
 > **Retired by D91 (2026-10-26) — kept as the record.** The two-round partner
 > exchange with a signed reproduction attestation is not run this edition. The
 > package week is now
-> [course milestone M17 — Reproducible Package and the Peer Cold Run](../../_research_project/2026Fall/milestone_17_package_and_cold_run.md),
+> [course milestone M17 — Reproducible Package and Your Own Cold Run](../../_research_project/2026Fall/milestone_17_package_and_cold_run.md),
 > due Sunday, December 6, 11:59 PM, and its brief carries the procedure: on
 > Monday you assemble the package and run it cold yourself ("solo proxy;
-> external cold run pending"); on Wednesday a colleague cold-runs it in class
-> from your written instructions alone and writes you a cold-run report; at the
-> Friday studio you repair it, clear the two blocking gates (the author
-> self-reproduction log and the release preflight), and make the second clean
-> run. The five package sins and the "watch silently" rule below carry over
-> unchanged; the attestation form does not. The content is left intact.
+> external cold run pending"); on Wednesday you audit it for the five sins and
+> defend it to your peers; at the Friday studio you repair it against your own
+> cold run, clear the two blocking gates (the author self-reproduction log and
+> the release preflight), and make the second clean run. **D93 (2026-11-30)
+> moved the colleague's cold run out of Week 15:** there is no in-class package
+> exchange, and a colleague reruns your submitted package in Week 16 for
+> [course milestone M18 — Peer Reproduction: Rerun a Colleague's Results](../../_research_project/2026Fall/milestone_18_peer_reproduction.md),
+> due Friday, December 11, 11:59 PM, working from your written instructions
+> alone. The five package sins below carry over unchanged; the "watch silently"
+> rule lives on as that written-instructions-alone rule; the attestation form
+> does not carry over. The content is left intact.
 
 *Assemble a package a stranger can rebuild your findings from, then have a
 classmate actually do it and sign. Governs

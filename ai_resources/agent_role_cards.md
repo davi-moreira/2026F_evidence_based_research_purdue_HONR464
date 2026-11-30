@@ -13,7 +13,8 @@ to you. Full system prompts live in `genai_studio/roles/`, not here.*
 **Every one of these thirteen roles is built as a GenAI Studio custom model** —
 the course's purpose-built reviewer bench, wired to the course knowledge base and
 shared to the course group. Five of them are **required graded touchpoints** (the
-M6, M8, M10, and M17 consults); each of those cards names its milestone. The other
+M6, M8, M10, and M17 consults); each of those cards names its milestone, and the
+Reproducibility Auditor's card also names M18, where its help is optional. The other
 eight roles have **both homes**: they live as GenAI Studio custom models *and* you
 can run them as **Gemini-prompted roles** in Colab by pasting the role's briefing
 at the top of a chat. The card tags each role's home(s). Every card ends with an
@@ -115,13 +116,13 @@ and log it in your [AI Research Ledger](ai_research_ledger_template.md).
 - **Blind spots:** works from what you show it; a figure it cannot see, it cannot audit.
 - **Escalation line:** this role must hand back to you when you set the final headline claim and its boundary.
 
-### Reproducibility Auditor *(GenAI Studio custom model — M17 touchpoint)*
+### Reproducibility Auditor *(GenAI Studio custom model — M17 touchpoint; optional at M18)*
 - **Purpose:** checks whether your package can be rebuilt by a stranger, and traces numbers from data to claim.
-- **When to consult:** M17, when assembling your package and before the in-class package exchange.
+- **When to consult:** M17, when assembling your package and before you hand it in; optionally at M18, when you rerun the colleague's package you were assigned.
 - **Give it:** the package contents, run order, and the headline number to trace.
 - **Returns:** the five package sins if present (hard-coded paths, missing seeds, by-hand edits, undocumented exclusions, stale data) and broken lineage links.
 - **Blind spots:** cannot actually run the notebook; a clean-run claim still needs a real restart-and-run-all by a human.
-- **Escalation line:** this role must hand back to you when you label a run or write your Gate 1 self-reproduction log. Only a human clean run justifies "it reproduces."
+- **Escalation line:** this role must hand back to you when you label a run, write your Gate 1 self-reproduction log, or decide the verdict in your M18 reproduction report. Only a human clean run justifies "it reproduces."
 
 ### Research-Note Reviewer *(both homes)*
 - **Purpose:** reviews your research note for claims that outrun their ledger and caveats dropped under polish.

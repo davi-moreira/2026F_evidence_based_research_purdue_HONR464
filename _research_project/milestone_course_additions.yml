@@ -61,6 +61,12 @@
 # M17 presents Book Milestone 11. The D50/D90 entries for M12-M16 moved under
 # `retired:` with `retired_by: D91`, kept verbatim as the record.
 #
+# AMENDED 2026-11-30 (instructor ruling, D93). M17 is split: M17 keeps the
+# package, the student's own cold run, the gates and the second clean run (still
+# `pure`, on Book Milestone 11's working-alone route); the new M18, the peer
+# reproduction of a colleague's submitted package, is course-only, with no
+# crosswalk row, and prints its own instructions.
+#
 # THIS FILE IS THE SINGLE SOURCE OF TRUTH for both distinctions.
 # scripts/build_handout_pdfs.py reads `classification` (the PDF section) and
 # scripts/update_schedule_badges.py reads `schedule_mark` (the schedule plus),
@@ -1612,15 +1618,79 @@ milestones:
   M17:
     schedule_mark: false
     classification: pure
-    reason: Book Milestone 11 itself (assemble the package, run it cold, the external test, fix and freeze). The course
-      runs the external test as an in-class package exchange and adds the two blocking gates moved from the retired
-      M13 lock (D91); under the narrowed rule those live in the brief, not in the PDF.
+    reason: Book Milestone 11 itself, on the book's own working-alone route (assemble the package, run it cold
+      yourself, label the run 'solo proxy; external cold run pending', fix and freeze). The course adds the two
+      blocking gates moved from the retired M13 lock (D91); under the narrowed rule those live in the brief, not in
+      the PDF. D93 moved the external test out to M18.
     schedule_note: null
     instructor_notes:
     - 2026-10-26 (Davi, D91) — M17 presents Book Milestone 11 only. The research-note revision (Book Milestone 9 v2) the old M16 carried left the chain; M16's plan carries the research forward. The cold-run report each student writes on a colleague's package is now required and attached to lastname_m17.pdf.
+    - 2026-11-30 (Davi, D93) — M17 split. M17 keeps the package, the student's own cold run, the two gates and the second clean run; the in-class package exchange and the colleague's cold-run report leave M17. The colleague's run becomes M18 (peer reproduction), assigned by the instructor after the M17 deadline.
     extra_artifacts:
     - name: lastname_m17_package.zip
-      why: Your repaired reusable package (or a shared folder or repository link). It must run top to bottom in a clean session, so it travels as its own artifact.
+      why: Your repaired reusable package (or a shared folder or repository link). It must run top to bottom in a clean session, so it travels as its own artifact, and it is the package a colleague reproduces next.
+  M18:
+    schedule_mark: false
+    classification: additions
+    instructions: course-only
+    reason: D93 (2026-11-30) — the external cold run of Book Milestone 11 (its step 3, 'have someone else run it
+      without your help'), made by an instructor-assigned colleague on the submitted M17 package. The book page
+      treats it as a step inside Milestone 11, so it has no page of its own and the instructions are the course's.
+    schedule_note: rerun a colleague's results
+    additions_markdown: |
+      ### The assignment
+
+      After the previous milestone closes, your instructor assigns you one colleague's
+      submitted reproducible package. Nobody reproduces their own. Your job is to obtain
+      your colleague's results from their data, their code, and their written instructions
+      alone, while someone else does the same for yours. This is the external cold run your
+      own package record promised: "solo proxy; external cold run pending."
+
+      - **Written instructions only.** Do not ask the author how to run it. Every place you
+        would have asked is a finding. If the package will not run at all, record where it
+        stopped and write to your instructor, who can authorize one logged question.
+      - **AI help is optional.** An assistant may explain an error, read code with you, or
+        suggest how to install a missing library. It may not decide whether a number
+        matched, write your verdict, or quietly repair the package.
+      - **Respect the permissions.** Use the data and code only for this run, share none of
+        it, and delete your local copies once you submit. If the data cannot reach you,
+        reproduce every step the package allows and record the boundary.
+      - **Your report reaches the author as feedback.** It does not set their grade.
+
+      ### What goes in your report
+
+      1. **The setup record.** Whose package, its version or manifest date, what it
+         contains against its manifest, and the clean environment you ran it in.
+      2. **The reproduction table.** One row for every number on your colleague's poster
+         and in their claim-to-evidence table: the poster value, the value your rerun
+         printed, both uncertainties, and a verdict of matched, not matched, or could not
+         run. State your tolerance once, above the table.
+      3. **Stalls and workarounds, ranked by threat.** Each stall located, classed as a
+         code defect or a missing instruction, with how you got past it and the line or
+         change that would have prevented it. Every workaround counts, including any fix an
+         AI tool suggested. Rank by threat to the result, not by ease of repair.
+      4. **The verdict and a claim-boundary note.** Reproduced, reproduced after
+         documented workarounds, partly reproduced, or not reproduced, defended from your
+         table and labelled an independent cold run. Then: does the README's one-line
+         finding say no more than the reproduced numbers and their uncertainty support?
+      5. **AI Research Ledger rows.** One per AI-assisted step with its verification, or
+         one row stating that you used no AI.
+      6. **A dossier line**, and as an appendix, the notebook you ran with its outputs
+         visible.
+
+      ### How it is graded
+
+      You are scored on how well you tested the package, never on whether it reproduces.
+      An honest "this did not reproduce, and here is where it stopped" can earn full marks.
+
+      {{RUBRIC_TABLE}}
+
+      Numbers copied from the poster rather than printed by your rerun score the first two
+      rows at the lowest band. An unreported repair caps the verdict row. A missing AI
+      Research Ledger entry scores the last row zero and returns the submission. This
+      milestone closes the term and is not revision-eligible.
+    instructor_notes:
+    - 2026-11-30 (Davi, D93) — new milestone. Assign the packages on Brightspace after the M17 deadline (a rotation so nobody reproduces the person reproducing them, where the roster allows). Forward each report to the package's author as feedback. Check every package's permission determination before it travels: an IRB-governed dataset may not be shareable with a classmate, in which case the reproducer runs what the access recipe and code allow.
 retired:
   M17:
     classification: retired

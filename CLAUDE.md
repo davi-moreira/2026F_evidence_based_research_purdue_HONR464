@@ -328,11 +328,15 @@ the live presentation is scored at the Expo); **M16** the conference reflection
 (the two ASYNCHRONOUS sessions after the Expo: survey Fri Nov 20, plan to improve
 and complete the research Mon Nov 23; its brief carries NO dates). **Studio 11
 runs POST-conference on Week 15 in the standard frame**: **M17 presents Book
-Milestone 11** (the package, the solo cold run, the in-class package exchange on
-the Week-15 Wednesday, the two blocking gates moved from the retired M13 lock,
-the second clean run; due Sun Dec 6). Week 16 still TEACHES Studio 12 but
-collects nothing (D54), and the last Friday (Dec 11) is the course-closing
-reflection, graded under participation. Course milestones are **M1–M17**; never
+Milestone 11** (the package, the solo cold run, the two blocking gates moved from
+the retired M13 lock, the second clean run; due Sun Dec 6). **D93 (2026-11-30)
+split M17**: the Week-15 Wednesday package exchange is withdrawn, and **M18, Peer
+Reproduction** (due **Fri Dec 11**, 11:59 PM) has each student reproduce an
+instructor-assigned colleague's submitted M17 package cold, AI help optional
+(course-only, no crosswalk row, no carry-forward record, not revision-eligible).
+Week 16 still TEACHES Studio 12 (its Book Milestone is not collected, D54), and
+the last Friday (Dec 11) is the course-closing reflection, graded under
+participation, with M18 due that night. Course milestones are **M1–M18**; never
 write M0. The D50/D90 briefs D91 replaced live in
 `_research_project/2026Fall/_retired_d91/`.
 
@@ -662,7 +666,7 @@ no title). **Chapter review is FROZEN until Architecture v1 (D35;
 3. **Notebook content must reflect the book** — course notebooks derive from
    the chapters; every notebook's wrap-up names its chapters; never edit a
    chapter's design content without checking its notebook (and vice versa).
-   Every milestone brief M1–M17 **names** its **Book Anchor** chapters but no
+   Every milestone brief M1–M18 **names** its **Book Anchor** chapters but no
    longer collects them (D57): each "It is your turn" section is handed in on
    its own chapter's reading date, under **IYT Practice** (15%, D61). The
    anchors do not partition the book's 40 active lessons — ch. 38–40 anchor to
@@ -896,7 +900,7 @@ material.
   (nb01–nb16, one per week); milestone studio notebooks `msNN_topic_student.ipynb`.
 - Instructor notebooks (gitignored): `notebooks/instructor/…_instructor.ipynb`
 - Cell sources (gitignored, canonical for editing): `_production_kit/nb_sources/`
-- Milestone briefs: `_research_project/2026Fall/milestone_NN_<slug>.md` (M1–M17;
+- Milestone briefs: `_research_project/2026Fall/milestone_NN_<slug>.md` (M1–M18;
   the two D49 briefs the renumber retired are archived under `_retired_d50/`, and
   the five D50/D90 conference-block briefs D91 replaced under `_retired_d91/`)
 - Commit messages: `<type>: <subject>` (feat|fix|docs|chore|build|refactor) with a
@@ -904,7 +908,8 @@ material.
 
 ---
 
-**Version:** 8.0 — D92, the dress rehearsal dropped (2026-11-09, DECISIONS.md D92): practice presentations at the printed poster move to Mon Nov 16 (nb13, Monday frame); Fri Nov 13 is a studio work session on M12, M13 and M14; M12 and M13 move to Sun Nov 15 with M14; the dress-rehearsal material is retired in place (protocol bannered, nb13 optional depth).
+**Version:** 8.1 — D93, M17 split (2026-11-30, DECISIONS.md D93): M17 keeps the reproducible package, your own cold run, the two gates and the second clean run (Sun Dec 6); the Wed Dec 2 package exchange is withdrawn; new M18 peer reproduction of a colleague's submitted package, AI help optional, due Fri Dec 11; chain M1–M18, weights unchanged.
+(8.0 — D92, the dress rehearsal dropped (2026-11-09, DECISIONS.md D92): practice presentations at the printed poster move to Mon Nov 16 (nb13, Monday frame); Fri Nov 13 is a studio work session on M12, M13 and M14; M12 and M13 move to Sun Nov 15 with M14; the dress-rehearsal material is retired in place (protocol bannered, nb13 optional depth).)
 (7.9 — D91, the conference block rebuilt on QM 47400's post-lock sequence (2026-10-26, DECISIONS.md D91): M11 final poster = the print file (Sun Nov 8, terminal); M12 presentation planning (Wed Nov 11) with the Round 02 confirmation; M13 peer review (Thu Nov 12; questions asked at the Fri Nov 13 practice presentations); M14 LinkedIn invitation (Sun Nov 15, completion); M15 Expo presentation confirmation (Tue Nov 17, photo, completion; live score at the Expo); M16 conference reflection (survey + plan, the two async sessions, due Mon Nov 23, no dates in the brief); M17 = Book Milestone 11 (Sun Dec 6) with the old lock's package, cold run and gates. Chain M1–M17; carry-forward record exempts M12–M16; weights unchanged. ⚠ For Davi: Brightspace M11–M17, the Qualtrics survey, the poster folder for M13, and the announcement.)
 (7.8 — D83, Further Research Routes (2026-09-25, DECISIONS.md D83): six book-only chapters 41–46 (natural experiments, survey experiments, audit studies, text as data, qualitative inquiry, evidence synthesis) after Studio 12; Tier-B sections in ten existing chapters (IYT untouched except ch12 step 4's pointer); appendix C field guide (IV, synthetic control, staggered DiD, ethnography, QCA, networks, Bayesian); book scope widened to empirical research with precise, checkable answers; live course byte-identical (numbering, IYT 35, decks, schedules, briefs). ⚠ Owed: full Codex re-review of the content (r1–r4) after the Codex quota resets 2026-09-30 (briefs ready in `_adm/codex_collab/2026-09-25_edrai-further-routes/codex/`); the pre-existing ch21 misconception pin was re-pinned after review (the edit was a benign cross-reference swap).
 (7.7 — D82, the carry-forward record opens every milestone from M4 (2026-09-25, DECISIONS.md D82): generated **Start here** block at the top of every milestone PDF and brief from M4 (says THAT the numbered requests and the action plan's steps come first, never WHAT they ask); ✚ on M4–M16; new rubric row *Carry-forward: your action plan's steps (10)* with the other rows rescaled proportionally to 90, plus a *What this rubric scores* book-check map; book table relabelled *The book's own checks* in course PDFs; workbooks 4–12 open with a review-response table; Brightspace milestone HTML now generated from the briefs; M1–M3 rubrics untouched. ⚠ For Davi: repost M5–M16 instructions/PDFs on Brightspace and send `_announcements/2026-09-25_carry_forward_record.md`.

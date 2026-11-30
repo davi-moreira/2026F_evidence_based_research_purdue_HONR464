@@ -13,7 +13,7 @@ standing and is the guaranteed way every milestone touchpoint works.*
 There are two ways to consult a reviewer role, and **neither is second-class**:
 
 - **Manual UI (guaranteed).** A browser and your Purdue login. Every M6/M8/M10/M17
-  touchpoint is designed to work this way. Jump to *Manual-UI fallback* below.
+  touchpoint, and the optional M18 one, is designed to work this way. Jump to *Manual-UI fallback* below.
 - **API / Colab (this document, an enhancement).** Lets you call a role from code
   and script the Week-16 sequence. It needs a personal API key, which the
   instructor confirms is available during setup (the open item). If your key does
@@ -221,7 +221,8 @@ exactly as in the UI. A role's output — however fluent — is not evidence unt
 have checked it against your own materials and named the check in the ledger's
 verification column. "It looked right" is not a verification. If the role touched a
 required touchpoint (M6, M8, M10, M17), the ledger row is required, and it is graded
-on the quality of your verification, not on the model's answer.
+on the quality of your verification, not on the model's answer. At M18, where AI
+help is optional, every AI-assisted step still gets its ledger row.
 
 Remember the correlated-error warning: if you also ran this past Gemini and the two
 agree, that agreement is **not** confirmation. Both are large models trained on
