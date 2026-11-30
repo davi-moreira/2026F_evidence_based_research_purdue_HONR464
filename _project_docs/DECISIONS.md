@@ -5758,9 +5758,15 @@ file `milestone_17_package_and_cold_run.pdf` overwritten with the regenerated PD
 distribution now gives all eighteen items 5.5556; a **Milestone 18** assignment
 (folder 1693387) created on M17's pattern: due and end Fri Dec 11, 11:59 PM ET, PDF
 only, instructions linking the PDF. The Schedule module only links the website.
-**Not done (messages to students, held for Davi):** the published Nov 30 "Important
-Dates" announcement still lists the Dec 2 package exchange and no M18; the scheduled
-Dec 7 one lists no M18; no announcement of the change has been posted.
+**Announcements (posted on Davi's go-ahead, 2026-11-30):** "A change to Milestone 17,
+and a new Milestone 18" published (2080994); the published Nov 30 "Important Dates"
+post (2056045) edited as a minor edit (Dec 2 exchange removed, M17 line reworded, M18
+assigned Dec 7 and due Dec 11 added); the scheduled Dec 7 post (2056046) gained the
+same two M18 lines and stays scheduled for Dec 7, 10:00 AM. Both assignments
+verified open for submission: visible, available since Aug 24, no release
+restrictions, grade items visible and counted. As with every milestone, each
+closes at its due time (end date = due date), so a late submission under the
+−10/day rule needs special access.
 The auto-commit's full-site render (fb53661) pruned 111 deck assets under
 `docs/site_libs/revealjs` and `quarto-diagram`; they were restored from 6749a5b.
 **Check before Mon Dec 7:** each package's permission determination before it
