@@ -5804,5 +5804,6 @@ two paragraphs added to its instructions (one after *Reporting Process*, one und
 category and visibility verified unchanged after the PUT. The syllabus `.docx` still
 says "report via email" and was not regenerated (the term's last week; D62 applies if it
 is ever rebuilt). The published Nov 30 announcement (2080486) still says "by email";
-a short update announcement is drafted at
-`_announcements/2026-12-01_extra_credit_survey_issues.md` for Davi to post.
+on Davi's go-ahead a short update announcement was published the same day
+(2082373, 3:48 PM ET; text in `_announcements/2026-12-01_extra_credit_survey_issues.md`),
+so all four students hear the rule, not only the one who asked.
