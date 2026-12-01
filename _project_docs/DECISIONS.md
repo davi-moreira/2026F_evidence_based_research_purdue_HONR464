@@ -5772,3 +5772,37 @@ The auto-commit's full-site render (fb53661) pruned 111 deck assets under
 **Check before Mon Dec 7:** each package's permission determination before it
 travels (an IRB-governed dataset may not be shareable with a classmate, and then the
 reproducer runs what the access recipe and code allow).
+
+---
+
+## D94 — Issues reported in a studio feedback survey count for the materials extra credit (2026-12-01)
+
+**Context.** The syllabus extra credit for issues in the course materials (0.25% each,
+added to final Participation points) counts only issues reported by email and confirmed
+in Davi's reply. A student pointed out that several of her error reports went into the
+studio feedback surveys, whose open question asks for the first place the author should
+revise. The survey record confirms it: five of her answers report specific errors
+(Chapters 15, 22, 25, 29, 32) besides the Chapter 4 issue she also emailed.
+
+**Ruling (Davi, 2026-12-01).** An issue described in a studio feedback survey answer
+counts the same way as an emailed one, for every student. Davi checks it against the
+survey record and confirms whether it is valid under the assignment's existing
+definition (typos, factual errors, ambiguities, inconsistencies; unique and substantial
+enough to warrant a revision). An issue reported in both places counts once. The
+student adds a list to the same PDF (studio, chapter and section, what was reported).
+Only the studio feedback surveys qualify, because they are submitted under a Purdue
+username; the anonymous course evaluation and the no-name course reflection do not.
+The deadline is unchanged: Fri Dec 4, 11:59 PM.
+
+**No course rule is touched.** The survey's completion credit (Participation, D57) and
+the issue's extra credit are separate credits, so nothing is counted twice. No weight,
+deadline, or other extra-credit rule changes.
+
+**Applied.** Brightspace assignment 1612830 "Extra Credit: Issues in Course Materials":
+two paragraphs added to its instructions (one after *Reporting Process*, one under
+*Submission Instructions*), all existing text kept; due date, end date, grade item,
+category and visibility verified unchanged after the PUT. The syllabus `.docx` still
+says "report via email" and was not regenerated (the term's last week; D62 applies if it
+is ever rebuilt). The published Nov 30 announcement (2080486) still says "by email";
+a short update announcement is drafted at
+`_announcements/2026-12-01_extra_credit_survey_issues.md` for Davi to post.
