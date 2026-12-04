@@ -203,9 +203,11 @@ the number M17 now means the Studio 11 reproducible package, not the
 release-and-final-chapter milestone D54 retired. D93 (2026-11-30) split M17 in
 two: M17 keeps the package and the author's own solo cold run, and the new
 **M18, Peer Reproduction**, reruns a colleague's submitted package in Week 16.
-Week 16 therefore collects one milestone (amending D54), and the last Friday,
-Dec 11, is still the course-closing reflection session, collected under
-participation; M18 is due that night.
+Week 16 therefore collects one milestone (amending D54). D95 (2026-12-04) widened
+M18 to every other package, one Peer Reproduction form response each, made Mon
+Dec 7 and Wed Dec 9 in-class M18 work sessions, and moved the last Friday, Dec 11,
+online because of the QM 47400 showcase: the course-closing reflection is done
+asynchronously and collected under participation; M18 is due that night.
 
 - **Return feedback within 3 days** of each milestone.
 - **Revision window: 7 days** from feedback, for up to half the lost points, on
@@ -368,7 +370,7 @@ optional help on the colleague's package (D93):
 | M9  | Robustness & Sensitivity Reviewer |
 | M11 | Poster Critic (optional last reading of the final poster; the required run is at M10, on the draft) |
 | M17 | Reproducibility Auditor (the student's own package, before it is submitted) |
-| M18 | Reproducibility Auditor (optional, alongside the student's own assistant, on the colleague's package being rerun; D93) |
+| M18 | Reproducibility Auditor (optional, alongside the student's own assistant, on each colleague's package being rerun; D93, D95) |
 
 Before the first class:
 
@@ -451,21 +453,29 @@ Week 16. There is no in-class package exchange. Run the two weeks as follows:
    second clean run after the last edit. M17 is due Sun Dec 6, 11:59 PM. A
    submission missing either gate record, or with a row still marked blocking,
    is returned rather than graded.
-4. **After the M17 deadline**, assign each student one colleague's submitted
-   M17 package (nobody receives their own) and share it with them.
-5. **Week 16:** each student reproduces the colleague's results cold, in a
-   clean environment, from the written instructions alone. AI help is optional
-   (the GenAI Studio Reproducibility Auditor or the student's own assistant):
-   every AI-assisted step gets an AI Research Ledger row with its verification,
-   or one row records that the reproduction was done without AI. The report,
-   `lastname_m18.pdf`, holds the setup record, a number-by-number table of
-   every poster number and its uncertainty against the rerun value, every stall
-   and missing instruction ranked by threat, and a verdict (reproduced /
-   reproduced after documented workarounds / partly reproduced / not
-   reproduced). M18 is due Fri Dec 11, 11:59 PM; it carries no carry-forward
-   record and is not revision-eligible.
-6. **Forward each M18 report to the author** of the package it reran, as
-   feedback.
+4. **After the M17 deadline, before Monday's class** (D95), put every submitted
+   M17 package in the view-only shared folder, one subfolder per author, after
+   checking each package's permission determination. The folder and form links
+   are in the Brightspace M18 assignment description only.
+5. **Week 16 (D95):** each student evaluates **every package other than their
+   own** (three each), cold, in a clean environment, from the written
+   instructions alone, and submits one **M18 Peer Reproduction** form response
+   per package (`surveys/m18_peer_reproduction_survey.md`): the setup record and
+   cold run, a number-by-number table of every poster number and its
+   uncertainty against the rerun value, the verdict (reproduced / reproduced
+   after documented workarounds / partly reproduced / not reproduced) and a
+   claim-boundary note, every stall ranked by threat, ratings and feedback for
+   the author, and the AI Research Ledger rows. AI help is optional (the GenAI
+   Studio Reproducibility Auditor or the student's own assistant). Monday's
+   class opens with the instructions; Monday and Wednesday are work sessions
+   with no in-class review. Students do not ask authors; the instructor may
+   authorize one logged question for a package that will not run at all. Each
+   response is scored with the brief's rubric, and **the M18 score is the mean
+   of the student's per-response scores** (a missing response scores 0). M18 is
+   due Fri Dec 11, 11:59 PM; it carries no carry-forward record and is not
+   revision-eligible.
+6. **Send each author the responses about their package** (ratings and
+   feedback), as feedback; they enter no one's grade.
 
 M17 and M18 are two of the eighteen scores in Final Project's Milestone
 Deliverables item; there is no separate replication category.
@@ -483,14 +493,16 @@ Deliverables item; there is no separate replication category.
   question: with the SRL score gone, the only graded live performance left in
   the course is the Expo presentation scored with the M15 brief's live rubric,
   worth 30% of a 12-point component since D79, which is **3.6 course points**.
-- **Fri Dec 11 — the course-closing reflection session.** M18, the peer
-  reproduction report, is due that night at 11:59 PM (D93). The reflection is written in the room and submitted by 11:59 PM,
+- **Fri Dec 11 — the course-closing reflection session, asynchronous since D95**
+  (the QM 47400 showcase). M18, the three peer-reproduction responses, is due
+  that night at 11:59 PM (D93, D95). The reflection is completed on the
+  student's own time and submitted by 11:59 PM,
   scored under **Participation** as one credit; Studio 12's feedback survey
   closes the same night.
 - **End-of-term wrap:**
   1. Grade M17, M18 and the course reflection (the reflection is a
-     Participation credit, due Fri Dec 11), forward each M18 report to the
-     author of the package it reran, and enter the Instructor/TA Evaluation score from
+     Participation credit, due Fri Dec 11), send each author the M18
+     responses about their package, and enter the Instructor/TA Evaluation score from
      the M11 final poster (the print file). No lecture notebook is collected (D79).
   2. **Archive the course:** confirm the site is rendered and pushed
      (`quarto render` → commit `docs/` → push), the instructor material is synced

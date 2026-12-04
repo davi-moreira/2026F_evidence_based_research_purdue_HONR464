@@ -331,12 +331,16 @@ runs POST-conference on Week 15 in the standard frame**: **M17 presents Book
 Milestone 11** (the package, the solo cold run, the two blocking gates moved from
 the retired M13 lock, the second clean run; due Sun Dec 6). **D93 (2026-11-30)
 split M17**: the Week-15 Wednesday package exchange is withdrawn, and **M18, Peer
-Reproduction** (due **Fri Dec 11**, 11:59 PM) has each student reproduce an
-instructor-assigned colleague's submitted M17 package cold, AI help optional
-(course-only, no crosswalk row, no carry-forward record, not revision-eligible).
-Week 16 still TEACHES Studio 12 (its Book Milestone is not collected, D54), and
-the last Friday (Dec 11) is the course-closing reflection, graded under
-participation, with M18 due that night. Course milestones are **M1–M18**; never
+Reproduction** (due **Fri Dec 11**, 11:59 PM) has each student reproduce a
+colleague's submitted M17 package cold, AI help optional (course-only, no crosswalk
+row, no carry-forward record, not revision-eligible). **D95 (2026-12-04)** widened
+it to **every other package**, one **M18 Peer Reproduction** Qualtrics response per
+package; the M18 score is the **mean of the per-response rubric scores** (a missing
+response = 0), and the ratings reach authors as feedback only. Week 16's Mon/Wed are
+in-class M18 work sessions (Lessons 38–40 stay assigned reading and IYT; Studio 12's
+Book Milestone is not collected, D54), and the last Friday (Dec 11) is
+**asynchronous** (the QM 47400 showcase; 43 = 40 in-person + 3 async): the
+course-closing reflection, graded under participation, with M18 due that night. Course milestones are **M1–M18**; never
 write M0. The D50/D90 briefs D91 replaced live in
 `_research_project/2026Fall/_retired_d91/`.
 
@@ -908,7 +912,8 @@ material.
 
 ---
 
-**Version:** 8.1 — D93, M17 split (2026-11-30, DECISIONS.md D93): M17 keeps the reproducible package, your own cold run, the two gates and the second clean run (Sun Dec 6); the Wed Dec 2 package exchange is withdrawn; new M18 peer reproduction of a colleague's submitted package, AI help optional, due Fri Dec 11; chain M1–M18, weights unchanged.
+**Version:** 8.2 — D95, M18 is the evaluation of every other package (2026-12-04, DECISIONS.md D95): one M18 Peer Reproduction form response per other package, M18 = mean of the per-response rubric scores; Mon Dec 7 / Wed Dec 9 are M18 work sessions; Fri Dec 11 is asynchronous (QM 47400 showcase); weights and due dates unchanged.
+(8.1 — D93, M17 split (2026-11-30, DECISIONS.md D93): M17 keeps the reproducible package, your own cold run, the two gates and the second clean run (Sun Dec 6); the Wed Dec 2 package exchange is withdrawn; new M18 peer reproduction of a colleague's submitted package, AI help optional, due Fri Dec 11; chain M1–M18, weights unchanged.)
 (8.0 — D92, the dress rehearsal dropped (2026-11-09, DECISIONS.md D92): practice presentations at the printed poster move to Mon Nov 16 (nb13, Monday frame); Fri Nov 13 is a studio work session on M12, M13 and M14; M12 and M13 move to Sun Nov 15 with M14; the dress-rehearsal material is retired in place (protocol bannered, nb13 optional depth).)
 (7.9 — D91, the conference block rebuilt on QM 47400's post-lock sequence (2026-10-26, DECISIONS.md D91): M11 final poster = the print file (Sun Nov 8, terminal); M12 presentation planning (Wed Nov 11) with the Round 02 confirmation; M13 peer review (Thu Nov 12; questions asked at the Fri Nov 13 practice presentations); M14 LinkedIn invitation (Sun Nov 15, completion); M15 Expo presentation confirmation (Tue Nov 17, photo, completion; live score at the Expo); M16 conference reflection (survey + plan, the two async sessions, due Mon Nov 23, no dates in the brief); M17 = Book Milestone 11 (Sun Dec 6) with the old lock's package, cold run and gates. Chain M1–M17; carry-forward record exempts M12–M16; weights unchanged. ⚠ For Davi: Brightspace M11–M17, the Qualtrics survey, the poster folder for M13, and the announcement.)
 (7.8 — D83, Further Research Routes (2026-09-25, DECISIONS.md D83): six book-only chapters 41–46 (natural experiments, survey experiments, audit studies, text as data, qualitative inquiry, evidence synthesis) after Studio 12; Tier-B sections in ten existing chapters (IYT untouched except ch12 step 4's pointer); appendix C field guide (IV, synthetic control, staggered DiD, ethnography, QCA, networks, Bayesian); book scope widened to empirical research with precise, checkable answers; live course byte-identical (numbering, IYT 35, decks, schedules, briefs). ⚠ Owed: full Codex re-review of the content (r1–r4) after the Codex quota resets 2026-09-30 (briefs ready in `_adm/codex_collab/2026-09-25_edrai-further-routes/codex/`); the pre-existing ch21 misconception pin was re-pinned after review (the edit was a benign cross-reference swap).

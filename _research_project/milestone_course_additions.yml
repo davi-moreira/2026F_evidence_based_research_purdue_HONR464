@@ -1636,61 +1636,83 @@ milestones:
     reason: D93 (2026-11-30) — the external cold run of Book Milestone 11 (its step 3, 'have someone else run it
       without your help'), made by an instructor-assigned colleague on the submitted M17 package. The book page
       treats it as a step inside Milestone 11, so it has no page of its own and the instructions are the course's.
-    schedule_note: rerun a colleague's results
+    schedule_note: rerun every colleague's package
+    submit_markdown: |
+      You submit this milestone through the **M18 Peer Reproduction form**, once for
+      every package other than your own: three responses in all. The responses are
+      what is graded. On Brightspace, under the M18 assignment, you upload a screenshot
+      of the summary page each response shows when you submit it, as your record. The
+      links to the form and to the shared folder of packages are in the M18 assignment
+      description on Brightspace, which also carries the deadline.
     additions_markdown: |
       ### The assignment
 
-      After the previous milestone closes, your instructor assigns you one colleague's
-      submitted reproducible package. Nobody reproduces their own. Your job is to obtain
-      your colleague's results from their data, their code, and their written instructions
-      alone, while someone else does the same for yours. This is the external cold run your
-      own package record promised: "solo proxy; external cold run pending."
+      After the previous milestone closes, every submitted reproducible package goes into
+      a shared folder, one subfolder per author. You evaluate every package other than
+      your own: one response to the Peer Reproduction form per package. Your job is to
+      obtain each author's results from their data, their code, and their written
+      instructions alone, while your colleagues do the same for yours. This is the
+      external cold run your own package record promised: "solo proxy; external cold run
+      pending." The links to the folder and the form are on your course platform.
 
-      - **Written instructions only.** Do not ask the author how to run it. Every place you
-        would have asked is a finding. If the package will not run at all, record where it
-        stopped and write to your instructor, who can authorize one logged question.
+      - **Class time is work time.** The two lecture sessions of the week are work
+        sessions: the instructions are presented in the first, and the rest is yours. A
+        workable pace is one package per session and the third on your own.
+      - **Written instructions only.** Do not ask an author how to run their package,
+        even when they sit in the same room. Every place you would have asked is a
+        finding. If a package will not run at all, record where it stopped and tell your
+        instructor, who can authorize one logged question.
       - **AI help is optional.** An assistant may explain an error, read code with you, or
         suggest how to install a missing library. It may not decide whether a number
-        matched, write your verdict, or quietly repair the package.
-      - **Respect the permissions.** Use the data and code only for this run, share none of
-        it, and delete your local copies once you submit. If the data cannot reach you,
-        reproduce every step the package allows and record the boundary.
-      - **Your report reaches the author as feedback.** It does not set their grade.
+        matched, write your verdict, or quietly repair a package.
+      - **Respect the permissions.** Use the data and code only for this evaluation, share
+        none of it, and delete your local copies once your last response is in. If the
+        data cannot reach you, reproduce every step the package allows and record the
+        boundary.
+      - **Your responses reach each author as feedback.** They are not part of the author's grade; they are your M18 grade.
 
-      ### What goes in your report
+      ### What goes in each response
 
-      1. **The setup record.** Whose package, its version or manifest date, what it
-         contains against its manifest, and the clean environment you ran it in.
-      2. **The reproduction table.** One row for every number on your colleague's poster
+      1. **The setup record and the cold run.** The package's version or manifest date,
+         what it contains against its manifest, and the clean environment you ran it in,
+         written before anything runs; then how far the run got.
+      2. **The reproduction table.** One line for every number on the author's poster
          and in their claim-to-evidence table: the poster value, the value your rerun
-         printed, both uncertainties, and a verdict of matched, not matched, or could not
-         run. State your tolerance once, above the table.
-      3. **Stalls and workarounds, ranked by threat.** Each stall located, classed as a
-         code defect or a missing instruction, with how you got past it and the line or
-         change that would have prevented it. Every workaround counts, including any fix an
-         AI tool suggested. Rank by threat to the result, not by ease of repair.
-      4. **The verdict and a claim-boundary note.** Reproduced, reproduced after
+         printed, both uncertainties, and matched, not matched, or could not run. State
+         your tolerance on the first line.
+      3. **The verdict and a claim-boundary note.** Reproduced, reproduced after
          documented workarounds, partly reproduced, or not reproduced, defended from your
          table and labelled an independent cold run. Then: does the README's one-line
          finding say no more than the reproduced numbers and their uncertainty support?
-      5. **AI Research Ledger rows.** One per AI-assisted step with its verification, or
+      4. **Stalls and workarounds, ranked by threat.** Each stall located, classed as a
+         code defect or a missing instruction, with how you got past it and the line or
+         change that would have prevented it. Every workaround counts, including any fix
+         an AI tool suggested. Rank by threat to the result, not by ease of repair.
+      5. **Ratings and feedback for the author.** Nine ratings from 1 to 5 and an overall
+         rating, one located thing that works, and the first fix the author should make.
+      6. **AI Research Ledger rows.** One per AI-assisted step with its verification, or
          one row stating that you used no AI.
-      6. **A dossier line**, and as an appendix, the notebook you ran with its outputs
-         visible.
+
+      Keep each notebook you ran, with its outputs visible, until final grades are
+      posted.
 
       ### How it is graded
 
-      You are scored on how well you tested the package, never on whether it reproduces.
-      An honest "this did not reproduce, and here is where it stopped" can earn full marks.
+      Each response is scored out of 100 with the rubric below, and the milestone score is
+      the mean of your response scores; a package you were expected to evaluate and did
+      not counts as zero. You are scored on how well you tested each package, never on
+      whether it reproduces. An honest "this did not reproduce, and here is where it
+      stopped" can earn full marks.
 
       {{RUBRIC_TABLE}}
 
       Numbers copied from the poster rather than printed by your rerun score the first two
       rows at the lowest band. An unreported repair caps the verdict row. A missing AI
-      Research Ledger entry scores the last row zero and returns the submission. This
+      Research Ledger entry scores the last row zero and returns the response. This
       milestone closes the term and is not revision-eligible.
     instructor_notes:
     - 2026-11-30 (Davi, D93) — new milestone. Assign the packages on Brightspace after the M17 deadline (a rotation so nobody reproduces the person reproducing them, where the roster allows). Forward each report to the package's author as feedback. Check every package's permission determination before it travels: an IRB-governed dataset may not be shareable with a classmate, in which case the reproducer runs what the access recipe and code allow.
+    - 2026-12-04 (Davi, D95) — M18 becomes the evaluation of EVERY other package (three each) through a Qualtrics form, one response per package, from a shared Dropbox folder; the form responses replace lastname_m18.pdf and the score is the mean of the per-response rubric scores. Mon Dec 7 and Wed Dec 9 are in-class M18 work sessions (instructions presented Monday, no in-class review); Fri Dec 11 is asynchronous. Put every submitted M17 package in the shared folder before Monday's class, after checking each package's permission determination.
 retired:
   M17:
     classification: retired

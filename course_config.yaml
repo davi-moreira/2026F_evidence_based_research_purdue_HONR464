@@ -41,6 +41,11 @@
 # place); the practice presentations move from Fri Nov 13 to Mon Nov 16; Fri
 # Nov 13 becomes a studio work session on M12, M13 and M14; M12 and M13 move to
 # Sun Nov 15, 11:59 PM, the same deadline as M14.
+# v6.3 (2026-12-04, D95): M18 becomes the evaluation of EVERY other package, one
+# Peer Reproduction form response per package (three each), scored as the mean of
+# the per-response rubric scores; Mon Dec 7 and Wed Dec 9 are M18 work sessions;
+# Fri Dec 11 is asynchronous (QM 47400 showcase): 43 = 40 in-person + 3 async.
+# Weights and due dates unchanged.
 # v6.2 (2026-11-30, D93): M17 is split. M17 keeps the reproducible package, your
 # own cold run, the two blocking gates and the second clean run (Sun Dec 6); the
 # Week-15 Wednesday package exchange is withdrawn. New M18 (Fri Dec 11): the
@@ -78,7 +83,7 @@ course:
   # ~9 h/week total. Verified 2026-08-22 against the myPurdue class list for
   # CRN 25596, which records 3.0 credit hours for all five enrolled students.
   expected_outside_hours_per_week: 6
-  modality: "in-person (1 async-online meeting)"
+  modality: "in-person (3 async-online meetings)"
   # Meeting time, classroom, and office-hours time/room are deliberately NOT
   # recorded here or on any public page: they ship in the course syllabus
   # document (Davi, 2026-07-31). The private course tracker holds them.
@@ -100,8 +105,8 @@ calendar:
   first_class: "2026-08-24"
   last_class: "2026-12-11"
   total_meetings: 43
-  in_person: 41
-  async_meetings: ["2026-11-20", "2026-11-23"]
+  in_person: 40
+  async_meetings: ["2026-11-20", "2026-11-23", "2026-12-11"]   # D95: Fri Dec 11 online (QM 47400 showcase)
   no_class: ["2026-09-07", "2026-10-12", "2026-11-18", "2026-11-25", "2026-11-27"]
   events:
     urc_expo: "2026-11-17"          # Tuesday — REQUIRED poster presentation
@@ -328,7 +333,7 @@ milestones:
   # M18, the peer reproduction, due the night of its Friday course-closing
   # reflection session (still scored under participation).
   M17: {title: "Reproducible package and your own cold run",       due: "2026-12-06", kind: "studio",   note: "Book Milestone 11 (the working-alone route: solo proxy); the package, your own cold run and the two blocking gates moved here from the retired M13 lock (D91). D93 moved the colleague's cold run out to M18"}
-  M18: {title: "Peer reproduction: rerun a colleague's results",   due: "2026-12-11", kind: "peer",     note: "D93 (2026-11-30): the external cold run of Book Milestone 11, made by an instructor-assigned colleague on the submitted M17 package; AI help optional; course-only; no carry-forward record; not revision-eligible; Friday 11:59 PM"}
+  M18: {title: "Peer reproduction: rerun a colleague's results",   due: "2026-12-11", kind: "peer",     note: "D93 (2026-11-30), amended D95 (2026-12-04): the external cold run of Book Milestone 11 on every other submitted M17 package, one M18 Peer Reproduction form response per package (three each); the M18 score is the mean of the per-response rubric scores, a missing response scoring 0; responses are feedback to authors, never the author's grade; Mon Dec 7 and Wed Dec 9 are in-class work sessions; AI help optional; course-only; no carry-forward record; not revision-eligible; Friday 11:59 PM"}
 
 # Two required mentor meetings with the instructor (D69, 2026-08-27).
 # Calibrated one-to-one against QM 47400's INSTRUCTOR rounds, whose dates these

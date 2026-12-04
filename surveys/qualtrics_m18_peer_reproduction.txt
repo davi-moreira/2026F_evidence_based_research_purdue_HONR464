@@ -1,0 +1,145 @@
+[[AdvancedFormat]]
+
+[[Block:Intro]]
+
+[[Question:DB]]
+[[ID:intro]]
+<b>HONR 46400 Peer Reproduction</b>, milestone M18.<br><br>Submit this form <b>once for every package in the course other than your own</b>: one response per package, three responses in all. For each package: download it from the shared folder, write down your setup <b>before you run anything</b>, run it cold in a brand-new runtime following its written instructions alone, and then fill in one response for it.<br><br>Keep your rerun's printed output open beside this form: every value you report must come from your own run, never from the poster. The back button works, and the summary at the end shows your answers so you can save them.<br><br>Your name is recorded because these responses are your M18 submission, and they are graded. Your ratings and feedback go to the package's author as feedback. They are not part of the author's grade.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:evaluator]]
+Your name.
+[[Choices]]
+EVALUATOR CHOICES: one line per student on the roster, first and last name, in the same order as the package list
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:package]]
+Whose package are you evaluating in this response? Your own package is not listed.
+[[Choices]]
+PACKAGE CHOICES: the same names, carried forward from the question above as its unselected choices (set in the Qualtrics editor)
+
+[[PageBreak]]
+
+[[Block:Setup]]
+
+[[Question:TE:Essay]]
+[[ID:setup]]
+<b>The setup record</b>, written before you run anything. The package's version or manifest date; what it contains, checked against its manifest (notebook, data or access recipe, environment record, README, licence and permissions note, claim-to-evidence table), and anything listed that is missing; the clean environment you ran it in (for example, a brand-new Colab runtime with nothing from your own work loaded); the date; and roughly how long the run took.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:run_extent]]
+How far did your cold run get, following the package's written instructions alone?
+[[Choices]]
+It ran from top to bottom, and every step was in the written instructions
+It ran from top to bottom, but only after workarounds the instructions did not give me
+It ran partly: it stopped at a step I could not get past
+It did not run at all
+The data could not reach me, so I ran every step the access recipe and the code allow
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:asked_author]]
+Did you ask the author anything about running this package?
+[[Choices]]
+No
+Yes, one question the instructor authorized (I describe it in the stalls box)
+Yes, without the instructor's authorization (I describe it in the stalls box)
+
+[[PageBreak]]
+
+[[Block:Reproduction]]
+
+[[Question:TE:Essay]]
+[[ID:table]]
+<b>The reproduction table.</b> On the first line, state your tolerance (with a fixed seed, a reproduced number should match to the precision printed on the poster; say so if you accepted anything looser, and why). Then write one line for <b>every number on the author's poster and in their claim-to-evidence table</b>, in this form:<br><br><i>number as printed on the poster | where it appears | value your rerun printed | uncertainty on the poster | uncertainty your rerun printed | matched / not matched / could not run</i><br><br>Keep <i>could not run</i> separate from <i>not matched</i>: the first is a gap in the package, the second is a number that came back different.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:verdict]]
+Your verdict for this package.
+[[Choices]]
+Reproduced: every number and its uncertainty came back within my tolerance, from the written instructions alone
+Reproduced after documented workarounds: the numbers came back, but only after steps the instructions did not give me
+Partly reproduced: some numbers came back and some did not, or some could not be run
+Not reproduced: the headline number did not come back, or the package could not be run
+
+[[Question:TE:Essay]]
+[[ID:verdict_defense]]
+Defend your verdict from your table in a few sentences, and label the run: an independent cold run by you, of this package version, on this date.
+
+[[Question:TE:Essay]]
+[[ID:boundary]]
+<b>Claim-boundary note.</b> Does the one-line finding in the author's README say no more than the reproduced numbers and their uncertainty support? If it says more, quote the sentence and say what it would need to read instead.
+
+[[PageBreak]]
+
+[[Block:Stalls]]
+
+[[Question:TE:Essay]]
+[[ID:stalls]]
+<b>Stalls and workarounds, ranked by threat to the result</b>, the most threatening first. For each one: <i>where</i> it happened (the README line, the cell, the file) · <i>what</i> happened · whether it is a <i>code defect</i> or a <i>missing instruction</i> · <i>how you got past it</i>, if you did · the one line or change that would have prevented it. Every workaround counts, including any fix an AI tool suggested and any change you made to the package. If nothing stalled, say what you checked to be sure. Start each stall on a new line.
+
+[[Question:Matrix]]
+[[ID:ratings]]
+Rate the package on each point, from 1 (a stranger cannot use it) to 5 (a stranger needs nothing more). These ratings are feedback for the author.
+[[Choices]]
+The README tells a stranger where to start and what to run, in order
+The environment record names the language, libraries, and versions that actually ran
+The data ship with the package, or the access recipe gets a stranger to them
+The notebook runs from top to bottom without editing the code
+Randomness is pinned (a seed), so a rerun prints the same numbers
+Every number on the poster traces to a cell or output in the package
+The uncertainty on the poster comes back, not only the point estimate
+The licence and permissions note says what a stranger may and may not do with the data and code
+The README's one-line finding claims no more than the reproduced numbers support
+[[Answers]]
+1 A stranger cannot use it
+2
+3
+4
+5 A stranger needs nothing more
+
+[[Question:MC:SingleAnswer:Horizontal]]
+[[ID:overall]]
+Overall, how ready is this package for a stranger to rerun?
+[[Choices]]
+1 (not ready)
+2
+3
+4
+5 (ready)
+
+[[PageBreak]]
+
+[[Block:Feedback]]
+
+[[Question:TE:Essay]]
+[[ID:works]]
+<b>What works.</b> One specific thing in this package that a stranger can rely on, where it is, and why the author should keep it.
+
+[[Question:TE:Essay]]
+[[ID:fix_first]]
+<b>The first fix.</b> The one change the author should make before anyone else reruns this package: where it goes, what it says or does, and which stall it would have prevented.
+
+[[Question:TE:Essay]]
+[[ID:more]]
+Anything else for the author (optional).
+
+[[PageBreak]]
+
+[[Block:AI Research Ledger]]
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:ai_used]]
+Did you use AI at any point in this evaluation?
+[[Choices]]
+Yes
+No
+
+[[Question:TE:Essay]]
+[[ID:ai_ledger]]
+<b>AI Research Ledger.</b> One row per AI-assisted step, with its eight fields: task delegated, tool used, prompt, output summary, decision, verification method, remaining concern, responsible researcher. An assistant may explain an error, read code with you, or suggest how to install a missing library; it may not decide whether a number matched, write your verdict, or quietly repair the package. If you used no AI, write one row that says so and names how you verified your table.
+
+[[Question:MC:SingleAnswer:Vertical]]
+[[ID:permissions]]
+Before you submit: you used this package only for this evaluation, you shared none of it, and you will delete your local copies once your last response is in.
+[[Choices]]
+I confirm

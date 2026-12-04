@@ -5807,3 +5807,77 @@ is ever rebuilt). The published Nov 30 announcement (2080486) still says "by ema
 on Davi's go-ahead a short update announcement was published the same day
 (2082373, 3:48 PM ET; text in `_announcements/2026-12-01_extra_credit_survey_issues.md`),
 so all four students hear the rule, not only the one who asked.
+
+## D95 — M18 becomes the evaluation of every other package, through a form; Mon/Wed of Week 16 are M18 work sessions and Fri Dec 11 is asynchronous (2026-12-04)
+
+**Context.** The QM 47400 showcase runs on Friday, December 11, at 2 PM, so the last
+HONR 46400 Friday cannot meet in person. D93 had made M18 one instructor-assigned
+colleague's package, reported in `lastname_m18.pdf`, with Week 16's Monday and
+Wednesday still teaching Studio 12's lessons.
+
+**Ruling (Davi, 2026-12-04).**
+
+1. **Mon Dec 7 and Wed Dec 9 are in-class M18 work sessions.** Monday opens with the
+   instructor presenting the M18 instructions; there is no in-class review of anyone's
+   work on either day. The Studio 12 lessons are not taught in class: Lessons 38–40
+   stay assigned reading, their *It is your turn* sections stay due Mon Dec 7 and Wed
+   Dec 9 under IYT Practice, and nb16 stays available as optional depth. The ten-minute
+   lab meeting, Wednesday's colleague release-audit and round 2 of the Evidence
+   Defences are not held; none carries a grade.
+2. **M18 is the evaluation of every package other than the student's own**, three per
+   student at n = 4, one response per package to the **M18 Peer Reproduction**
+   Qualtrics form (`SV_1Oi2KdIpxA6X2bY`; instrument
+   `surveys/m18_peer_reproduction_survey.md`; import file
+   `surveys/qualtrics_m18_peer_reproduction.txt`). The form replaces
+   `lastname_m18.pdf`. On Brightspace the student uploads a screenshot of each
+   response's summary page, as a record (Davi's M13 practice).
+3. **The M18 grade is the result of the student's evaluations.** Each response is
+   scored out of 100 with the brief's new six-row rubric (cold run 20, reproduction
+   table 25, stalls and threat ranking 20, verdict and claim boundary 15, feedback for
+   the author 10, AI Research Ledger 10) and per-response hard caps; the M18 score is
+   the mean of the per-response scores, a missing expected response scoring 0. A
+   package absent from the folder by Wednesday leaves the mean over those present.
+   The ratings and feedback go to each package's author as feedback and enter no
+   one's grade. Late responses lose 10 points a day each, for up to three days.
+4. **Fri Dec 11 is asynchronous** (the third async meeting: 43 = 40 in-person + 3
+   async). The work listed for the day: the Course Reflection Survey with its
+   confirmation screenshot, the Studio 12 feedback survey, the Final Project Peer
+   Evaluation, the nb16 next-study agenda and the semester's last ledger row, and the
+   third M18 response. Every due date stays where it was.
+
+**No weight, due date or other activity changes.** M18 is still one of eighteen
+equally weighted milestone scores, due Fri Dec 11, 11:59 PM, course-only, with no
+carry-forward record, not revision-eligible. Participation, IYT Practice and the
+Final Project shares are untouched.
+
+**Applied.**
+
+- `_research_project/2026Fall/milestone_18_peer_reproduction.md` rewritten (the
+  assignment, six components, Definition of Done, the per-response rubric, hard caps,
+  penalties, pitfalls); `milestone_course_additions.yml` M18 gains `submit_markdown`
+  and new `additions_markdown`; PDF and the generated M18 rubric files rebuilt.
+- `scripts/schedule_data/part4.py` meetings 41–43 rewritten (43 now `async-online`);
+  `course_config.yaml` calendar (`in_person: 40`, Dec 11 async) and the M18 note;
+  `scripts/validate_calendar.py` (label, 40 + 3); backbone, meeting schedule, session
+  guides and `schedule.qmd` regenerated; `INSTRUCTOR_IMPLEMENTATION_GUIDE.md` §7–8.
+- Qualtrics: survey built and published, force response everywhere but the optional
+  box, self-review guard verified in preview, open Mon Dec 7 to Tue Dec 15 12:00 AM
+  (the deadline plus three late days), response summary at the end.
+- Dropbox: the view-only shared folder `HONR46400_M18_Packages` (under
+  `_adm/student_research/2026Fall/peer_reproduction/`, gitignored), anyone with the
+  link, downloads allowed, no expiry (the plan does not offer one).
+- Brightspace: M18 assignment 1693387 instructions rewritten with the folder and form
+  links, the grade rule and the screenshot step (due date, end date, grade item and
+  score out of 100 verified unchanged after the PUT); the M18 PDF replaced in Manage
+  Files; an UNPUBLISHED announcement (2085446, text in
+  `_announcements/2026-12-04_m18_peer_reproduction_and_week16.md`) for Davi to review
+  and publish, which presents the Friday asynchronous work.
+
+**Left for Davi.** Publish the announcement; put the four M17 packages in the folder
+after the Sun Dec 6 deadline; consider editing the scheduled Dec 7 "Important Dates"
+post (2056046), which still says M18 is a colleague's package and Dec 11 is the last
+class (suggested lines in the announcement file); the Brightspace M18 end date equals
+the due date, so a late response's screenshot cannot be uploaded there (the form
+itself stays open three more days). The syllabus `.docx` and the schedule `.docx` were
+not rebuilt (D62); nb16's notebook text still describes the Friday reflection as
+written in the room.

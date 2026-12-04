@@ -76,6 +76,7 @@ def no_class_days() -> dict[str, str]:
 ASYNC_LABELS: dict[date, str] = {
     date(2026, 11, 20): "Asynchronous online (post-Expo audience-data capture)",
     date(2026, 11, 23): "Asynchronous online (Thanksgiving reflection module)",
+    date(2026, 12, 11): "Asynchronous online (course-closing session; QM 47400 showcase, D95)",
 }
 
 
@@ -121,8 +122,8 @@ EVENTS: dict[date, str] = {
 
 # Invariants the whole course design relies on.
 EXPECT_TOTAL = 43
-EXPECT_INPERSON = 41   # D50: Fri Nov 20 became asynchronous
-EXPECT_ASYNC = 2   # D50: Fri Nov 20 + Mon Nov 23
+EXPECT_INPERSON = 40   # D50: Fri Nov 20 became asynchronous; D95: Fri Dec 11 too
+EXPECT_ASYNC = 3   # D50: Fri Nov 20 + Mon Nov 23; D95: Fri Dec 11
 
 
 def generate_meetings() -> list[dict]:
@@ -223,7 +224,7 @@ def main() -> int:
             print(f"  - {e}", file=sys.stderr)
         return 1
     if not args.quiet:
-        print("\n✓ calendar invariants hold (43 = 41 in-person + 2 async).")
+        print(f"\n✓ calendar invariants hold (43 = {EXPECT_INPERSON} in-person + {EXPECT_ASYNC} async).")
     return 0
 
 
