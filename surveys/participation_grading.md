@@ -149,6 +149,11 @@ excused absence longer than the drops can absorb, remove those items from that
 student's **N** rather than scoring them zero. Keep the rule stated as
 ⌈0.10 × N⌉ rather than as a flat "two", because a shrunken N earns fewer drops.
 
+> **Retired for this edition, kept for a future one (D96, 2026-12-04).** Davi
+> deleted the *Contribution adj. (Bonus)* column from the Brightspace gradebook: the
+> adjustment below is **not applied**, and Participation is the ledger result plus the
+> two syllabus bonuses. The rule is kept as written.
+
 **Constructive contribution.** The syllabus also names "other constructive
 contributions to the course", and that clause is not decorative. It is not a
 separate bucket with its own weight — it is a **documented adjustment of at most

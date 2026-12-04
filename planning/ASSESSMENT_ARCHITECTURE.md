@@ -347,7 +347,9 @@ participation points = 9.0 × (sum of the highest N − d credits) / (N − d)
 
 The syllabus clause "other constructive contributions to the course" is a
 **documented adjustment of at most ±0.9 points** on the ledger result, not a
-separate bucket with a weight.
+separate bucket with a weight. **Retired for this edition by D96 (2026-12-04):** the
+gradebook column was deleted and the adjustment is not applied; the rule is kept for a
+future edition.
 
 **Two things were retired to make this work.** Lecture notebooks were **not
 collected** — they were class instruments, and nothing was graded on them.

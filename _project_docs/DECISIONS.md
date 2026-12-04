@@ -5881,3 +5881,28 @@ the due date, so a late response's screenshot cannot be uploaded there (the form
 itself stays open three more days). The syllabus `.docx` and the schedule `.docx` were
 not rebuilt (D62); nb16's notebook text still describes the Friday reflection as
 written in the room.
+
+## D96 — Participation's ±0.9 contribution adjustment is retired for this edition (2026-12-04)
+
+**Context.** D57 made "other constructive contributions to the course" a documented
+adjustment of at most ±0.9 points on the Participation ledger result, carried in the
+Brightspace gradebook as the *Contribution adj. (Bonus)* column.
+
+**Ruling (Davi, 2026-12-04).** He does not want the adjustment and deleted the
+column from the gradebook. Participation is the ledger result,
+`9.0 × (sum of the highest 12 credits) / 12`, plus the two syllabus bonuses (the
+course-evaluation screenshot and the course-materials issue reports). No other weight,
+credit, drop or formula changes, and IYT Practice is untouched.
+
+**Retired in place, nothing deleted.** `course_config.yaml` keeps
+`contribution_adjustment: 0.9` and gains `contribution_adjustment_retired_this_edition:
+true` (no script reads either). Banners or notes in `surveys/participation_grading.md`,
+`planning/ASSESSMENT_ARCHITECTURE.md`, `_project_docs/INSTRUCTOR_IMPLEMENTATION_GUIDE.md`
+and `CLAUDE.md`. Statements elsewhere that the adjustment "never touches IYT Practice"
+remain true and were left as written.
+
+**Not changed, for Davi to decide.** The syllabus Participation paragraph (`syllabus.qmd`
+and the `.docx`), nb01's weights table, `brightspace/gradebook_spec.md` and the
+generator strings in `scripts/build_brightspace_kit.py` still list "other constructive
+contributions" among what Participation covers. With the adjustment retired, that
+clause has no mechanism.

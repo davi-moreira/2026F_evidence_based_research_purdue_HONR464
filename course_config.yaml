@@ -431,6 +431,9 @@ participation:
   formula: "points = 9.0 * (sum of the highest N-d credits) / (N-d)"
   contribution_adjustment: 0.9     # documented, at most +/- 0.9 course points — one tenth
                                    # of THIS 9% block. Never applied to iyt_practice.
+  contribution_adjustment_retired_this_edition: true   # D96 (2026-12-04): Davi deleted the
+                                   # "Contribution adj. (Bonus)" gradebook column; the
+                                   # adjustment is not applied. Kept for a future edition.
   items:
     studio_feedback:
       label: "Studio feedback survey (Qualtrics, one link)"

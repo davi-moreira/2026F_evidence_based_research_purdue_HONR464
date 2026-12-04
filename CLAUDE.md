@@ -419,7 +419,9 @@ participation points = 9.0 × (sum of the highest 12 credits) / 12
 ```
 
 "Other constructive contributions" is a documented **±0.9-point adjustment**, not a
-bucket with a weight — the block is still 9%.
+bucket with a weight — the block is still 9%. **D96 (2026-12-04) retired it for this
+edition:** Davi deleted the *Contribution adj. (Bonus)* gradebook column, so the
+adjustment is not applied; the rule stays on disk, retired in place.
 
 **Never reintroduce, in any surface:** lecture-notebook completion **as a participation
 item** (D74 collected the lecture notebooks weekly under their own 20% contract and D79

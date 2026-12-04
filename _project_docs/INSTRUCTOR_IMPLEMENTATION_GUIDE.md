@@ -258,7 +258,8 @@ item is one equal credit, graded for completion — the 12 per-studio feedback
 surveys (each Sunday that ends a studio week), the student profile survey
 (Aug 30) and the course reflection (Dec 11). Baseline **N = 14**, drop **d = 2**,
 so the block is `9.0 × (sum of the highest 12 credits) / 12`. Its ±0.9-point
-contribution adjustment belongs to this block alone. The contract is
+contribution adjustment belongs to this block alone, and is retired for this edition
+(D96: the gradebook column was deleted; nothing is applied). The contract is
 `surveys/participation_grading.md`; the dated assignment list is
 `planning/STUDIO_FEEDBACK_SCHEDULE.md`.
 
