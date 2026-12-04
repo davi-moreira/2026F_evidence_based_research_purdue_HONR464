@@ -92,7 +92,7 @@ One assignment per week, each collecting that week's notebook.
 | Lecture notebook — Week 13 · nb13 | Sun Nov 22, 2026 | `nb13_conference_student.ipynb` | Mon Nov 16 |
 | Lecture notebook — Week 13–14 · nb14 | Sun Nov 29, 2026 | `nb14_replication_redteam_student.ipynb` | Fri Nov 20 · Mon Nov 23 |
 | Lecture notebook — Week 15 · nb15 | Sun Dec 6, 2026 | `nb15_reproduce_and_package_student.ipynb` | Mon Nov 30 · Wed Dec 2 |
-| Lecture notebook — Week 16 · nb16 | Fri Dec 11, 2026 *(the term ends first, so this one closes on the last day of class)* | `nb16_release_next_cycle_student.ipynb` | Mon Dec 7 · Wed Dec 9 |
+| Lecture notebook — Week 16 · nb16 | Fri Dec 11, 2026 *(the term ends first, so this one closes on the last day of class)* | `nb16_release_next_cycle_student.ipynb` | Mon Dec 7 · Wed Dec 9 · Fri Dec 11 |
 
 ---
 
@@ -115,4 +115,4 @@ One assignment per week, each collecting that week's notebook.
 | 13 | nb13 | The public test: practice presentations and the Expo | Sun Nov 22, 2026 | 13 · Conference block | Mon Nov 16 | [open](https://colab.research.google.com/github/davi-moreira/2026F_evidence_driven_research_purdue_HONR464/blob/main/notebooks/student/nb13_conference_student.ipynb) |
 | 14 | nb14 | Async module: reflection on what the public test returned | Sun Nov 29, 2026 | 13–14 · Conference block | Fri Nov 20 · Mon Nov 23 | [open](https://colab.research.google.com/github/davi-moreira/2026F_evidence_driven_research_purdue_HONR464/blob/main/notebooks/student/nb14_replication_redteam_student.ipynb) |
 | 15 | nb15 | Studio 11: Reproduce and package | Sun Dec 6, 2026 | 15 · Studio 11 | Mon Nov 30 · Wed Dec 2 | [open](https://colab.research.google.com/github/davi-moreira/2026F_evidence_driven_research_purdue_HONR464/blob/main/notebooks/student/nb15_reproduce_and_package_student.ipynb) |
-| 16 | nb16 | Studio 12: Release and direct the next cycle | Fri Dec 11, 2026 | 16 · Studio 12 | Mon Dec 7 · Wed Dec 9 | [open](https://colab.research.google.com/github/davi-moreira/2026F_evidence_driven_research_purdue_HONR464/blob/main/notebooks/student/nb16_release_next_cycle_student.ipynb) |
+| 16 | nb16 | Studio 12: Release and direct the next cycle | Fri Dec 11, 2026 | 16 · Studio 12 | Mon Dec 7 · Wed Dec 9 · Fri Dec 11 | [open](https://colab.research.google.com/github/davi-moreira/2026F_evidence_driven_research_purdue_HONR464/blob/main/notebooks/student/nb16_release_next_cycle_student.ipynb) |

@@ -27,11 +27,11 @@
 
 ## The withdrawn draw, kept as a record
 
-**25 lab meetings**, one opening every Monday and Wednesday lecture from
+**23 lab meetings**, one opening every Monday and Wednesday lecture from
 Week 2 onward. Week 1's two lectures carry no reporter, because the format is
 modeled there first. Slots were drawn **randomly at the start of the semester**,
 with no rotation and no seats (D22), and **D74 carried that draw over unchanged**:
-the same 25 slots named each lecture's **reporter** rather than its
+the same 23 slots named each lecture's **reporter** rather than its
 lead, and there was no re-draw. **D75 then withdrew the assignment entirely**, so
 no slot in the table below is given to anyone.
 
@@ -103,8 +103,6 @@ the instructor.
 | **21** | 35 | Mon Nov 16 | nb13 · Sun Nov 22, 2026 | 13 | Conference block: the public test (practice presentations and the Expo) | Practice presentations at the printed poster: your M12 pitches, your classmates' M13 questions, and the capture line for tomorrow | Monday · guided investigation |
 | **22** | 38 | Mon Nov 30 | nb15 · Sun Dec 6, 2026 | 15 | Studio 11: Reproduce and package | The cold run: does your number come back without you in the room? | Monday · guided investigation |
 | **23** | 39 | Wed Dec 2 | nb15 · Sun Dec 6, 2026 | 15 | Studio 11: Reproduce and package | Package it for a stranger: the capsule, its five sins, and the live cold run | Wednesday · applied AI laboratory |
-| **24** | 41 | Mon Dec 7 | nb16 · Fri Dec 11, 2026 | 16 | Studio 12: Special topic: agentic AI, release, and the next cycle | Direct the closing review: wire the reviewer roles, then price their agreement | Monday · guided investigation |
-| **25** | 42 | Wed Dec 9 | nb16 · Fri Dec 11, 2026 | 16 | Studio 12: Special topic: agentic AI, release, and the next cycle | Audit the release before you release: the stale-run test and the seven-row audit | Wednesday · applied AI laboratory |
 
 ---
 
@@ -203,11 +201,3 @@ Kept in full, and re-owned. This section is the one part of the page D75 did not
 **Slot 23** · Wed Dec 2 · Package it for a stranger: the capsule, its five sins, and the live cold run
 
 > Challenge: the colleague capsule's cold-run record reads "Reran the notebook from a fresh runtime on the same machine; all numbers matched. Independent reproduction confirmed." Commit supported / unsupported / uncertain in writing, and name one element of the capsule you expect is genuinely strong.
-
-**Slot 24** · Mon Dec 7 · Direct the closing review: wire the reviewer roles, then price their agreement
-
-> Puzzle: four reviewer roles built in one tool, from one briefing, all return "no major problems", while a partner's single hostile role in a different tool flags a verb that reaches past the design. Commit a number in writing — four checks or one — and name the structural fact that decides it. The instructor's job, from minute 10, is to refuse a settlement by vote.
-
-**Slot 25** · Wed Dec 9 · Audit the release before you release: the stale-run test and the seven-row audit
-
-> Puzzle (the week's SCORED colleague audit): the colleague's release-audit page marks "Package matches cold run: clear" while their own change log, two pages later, shows the packaged note reworded two days after that run. Commit supported, unsupported, or uncertain in writing before any AI opens — and hold ready one element of the page that is genuinely sound and deserves defending.
